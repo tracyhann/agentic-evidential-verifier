@@ -39,6 +39,20 @@ Calibration under shift is a known weakness for uncertainty methods, so the clea
 | Duplicate support plus rare refute | Duplicate support count | Refute/conflict probability | Corrected preserves rare refute |
 | Calibration by perturbation | Perturbation family | ECE/Brier | Corrected improves dependency-shift cases |
 
+## Initial Minimal Run Plot Request
+
+The initial minimal oracle-fusion run must emit these plots before scaling to the 1,500-target serious run. Each plot should compare at least `naive_edl_sum`, `source_dedup`, `semantic_dedup`, `provenance_only`, and `oracle_provenance_corrected_edl` when the baseline is available.
+
+| Priority | Output file | Plot request | Grouping | Required interpretation |
+| --- | --- | --- | --- | --- |
+| 1 | `duplicate_count_vs_concentration.png` | Duplicate count vs Dirichlet concentration | Mean with bootstrap CI by duplicate count and method | Shows whether corrected fusion prevents artificial evidence-mass growth |
+| 2 | `duplicate_count_vs_support_probability.png` | Duplicate count vs `p_support` | Mean with bootstrap CI by duplicate count and method | Shows whether duplicate evidence changes the predicted support probability |
+| 3 | `independent_evidence_count_vs_concentration.png` | Independent evidence count vs concentration | Mean with bootstrap CI by independent community count and method | Confirms corrected fusion still rewards genuinely independent evidence |
+| 4 | `duplicate_support_plus_rare_refute.png` | Duplicate support plus one independent refute | Refute probability and conflict probability by duplicate-support count | Confirms rare independent refutation is preserved instead of washed out |
+| 5 | `calibration_by_perturbation.png` | Calibration by perturbation family | ECE and Brier by perturbation family and method | Tests whether correction improves dependency-shift calibration |
+
+Each plot should also have a companion `.csv` with the aggregated values used to draw the figure.
+
 ## Statistical Reporting
 
 | Item | Recommended report |
