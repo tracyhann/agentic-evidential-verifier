@@ -29,9 +29,9 @@ Convert target/evidence text and structured metadata into compact features for t
 
 | Method choice | Use here | Citation |
 | --- | --- | --- |
-| Frozen pretrained text encoder plus light task head | Avoid overfitting and keep first experiment focused on fusion | Common in compact verifier work such as [MiniCheck](../../../../surveys/papers/arxiv-2404-10774-minicheck.pdf) |
-| Semantic matching between claim and evidence | Use pair features instead of claim-only classification | [Neural semantic matching for FEVER](../../../../surveys/papers/arxiv-1811-07039-neural-semantic-matching-fever.pdf) |
-| Graph/evidence-node representations | Keep evidence nodes explicit for aggregation | [GEAR](../../../../surveys/papers/arxiv-1908-01843-gear.pdf) and [KGAT](../../../../surveys/papers/arxiv-1910-09796-kgat.pdf) |
+| Frozen pretrained text encoder plus light task head | Avoid overfitting and keep first experiment focused on fusion | Common in compact verifier work such as [MiniCheck](https://arxiv.org/abs/2404.10774) |
+| Semantic matching between claim and evidence | Use pair features instead of claim-only classification | [Neural semantic matching for FEVER](https://arxiv.org/abs/1811.07039) |
+| Graph/evidence-node representations | Keep evidence nodes explicit for aggregation | [GEAR](https://arxiv.org/abs/1908.01843) and [KGAT](https://arxiv.org/abs/1910.09796) |
 | Metadata as provenance signal | Use source/document/parent information outside text embeddings | Supported by the project overview and survey synthesis on citation audit |
 
 ## Model Boundary

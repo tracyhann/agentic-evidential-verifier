@@ -8,9 +8,9 @@ Prepare base target-centered evidence graphs for the first experiment. The goal 
 
 | Source | Role in this experiment | Why this source |
 | --- | --- | --- |
-| AVeriTeC | Primary base examples | Real-world claims, QA-style web evidence, sufficiency labels, and conflict/cherry-picking cases. See [AVeriTeC](../../../../surveys/papers/arxiv-2305-13117-averitec.pdf). |
+| AVeriTeC | Primary base examples | Real-world claims, QA-style web evidence, sufficiency labels, and conflict/cherry-picking cases. See [AVeriTeC](https://arxiv.org/abs/2305.13117). |
 | RAGTruth | Optional grounding examples | Useful for answer/evidence grounding and unsupported spans. The 06-24 plan cites RAGTruth for this role. |
-| FEVER | Optional pretraining only | Clean support/refute/NEI labels with evidence sentences. See [FEVER](../../../../surveys/papers/acl-N18-1074-fever.pdf). |
+| FEVER | Optional pretraining only | Clean support/refute/NEI labels with evidence sentences. See [FEVER](https://arxiv.org/abs/1803.05355). |
 | Synthetic seed examples | Controlled sanity checks | Allows exact expected behavior before using noisy real data. |
 
 ## Data Volume Plan
@@ -106,9 +106,9 @@ For oracle-only fusion, train/dev/test still matter because tuning discount caps
 
 | Method choice | Use here | Citation |
 | --- | --- | --- |
-| Retrieve-evidence-predict-verdict framing | Defines target/evidence/verdict structure | [FEVER](../../../../surveys/papers/acl-N18-1074-fever.pdf) |
-| Real-world QA evidence paths | Use QA evidence as compact evidence nodes | [AVeriTeC](../../../../surveys/papers/arxiv-2305-13117-averitec.pdf) |
-| Evidence-aware verification rather than claim-only classification | Keep evidence nodes explicit | [DeClarE](../../../../surveys/papers/arxiv-1809-06416-declare.pdf) |
+| Retrieve-evidence-predict-verdict framing | Defines target/evidence/verdict structure | [FEVER](https://arxiv.org/abs/1803.05355) |
+| Real-world QA evidence paths | Use QA evidence as compact evidence nodes | [AVeriTeC](https://arxiv.org/abs/2305.13117) |
+| Evidence-aware verification rather than claim-only classification | Keep evidence nodes explicit | [DeClarE](https://arxiv.org/abs/1809.06416) |
 | Avoid dataset-identity shortcuts | Store dataset name for splits only | Survey synthesis on dataset shortcuts and evidence quality in [related works](../../../../surveys/related-works.md) |
 
 ## Splitting Rules

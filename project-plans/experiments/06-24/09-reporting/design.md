@@ -34,12 +34,12 @@ This claim intentionally does not say the first experiment proves full long-hori
 
 | Claim in writeup | Supporting citation |
 | --- | --- |
-| Evidence-grounded verification was formalized by FEVER-style tasks | [FEVER](../../../../surveys/papers/acl-N18-1074-fever.pdf) |
-| Real-world evidence sufficiency and conflict require richer evidence paths | [AVeriTeC](../../../../surveys/papers/arxiv-2305-13117-averitec.pdf) |
-| EDL represents evidence through Dirichlet concentration | [Sensoy et al.](../../../../surveys/papers/neurips-2018-sensoy-edl-classification.pdf), [Josang](../../../../surveys/papers/springer-josang-2016-subjective-logic-chapter.pdf) |
-| EDL uncertainty semantics require caution | [Bengs et al.](../../../../surveys/papers/pmlr-bengs-2023-pitfalls-second-order-loss.pdf), [Juergens et al.](../../../../surveys/papers/pmlr-juergens-2024-relative-epistemic-edl.pdf), [Shen et al.](../../../../surveys/papers/neurips-2024-mirage-edl.pdf) |
-| Calibration should be tested under shift | [Ovadia et al.](../../../../surveys/papers/neurips-2019-ovadia-uncertainty-shift.pdf) |
-| Citation-like support must survive audit | [SourceCheckup](../../../../surveys/papers/nature-sourcecheckup-2025.pdf), [MiniCheck](../../../../surveys/papers/arxiv-2404-10774-minicheck.pdf) |
+| Evidence-grounded verification was formalized by FEVER-style tasks | [FEVER](https://arxiv.org/abs/1803.05355) |
+| Real-world evidence sufficiency and conflict require richer evidence paths | [AVeriTeC](https://arxiv.org/abs/2305.13117) |
+| EDL represents evidence through Dirichlet concentration | [Sensoy et al.](https://arxiv.org/abs/1806.01768), [Josang](https://link.springer.com/chapter/10.1007/978-3-319-42337-1_4) |
+| EDL uncertainty semantics require caution | [Bengs et al.](https://arxiv.org/abs/2203.06102), [Juergens et al.](https://arxiv.org/abs/2402.09056), [Shen et al.](https://arxiv.org/abs/2402.06160) |
+| Calibration should be tested under shift | [Ovadia et al.](https://arxiv.org/abs/1906.02530) |
+| Citation-like support must survive audit | [SourceCheckup](https://arxiv.org/abs/2402.02008), [MiniCheck](https://arxiv.org/abs/2404.10774) |
 
 ## Result Language Guardrails
 

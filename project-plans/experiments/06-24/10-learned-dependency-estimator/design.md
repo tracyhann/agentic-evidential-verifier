@@ -39,9 +39,9 @@ This should not block the first experiment. The first experiment should first pr
 
 | Method choice | Use here | Citation |
 | --- | --- | --- |
-| Semantic matching for evidence pairs | Capture paraphrase and semantic dependence | [Neural semantic matching for FEVER](../../../../surveys/papers/arxiv-1811-07039-neural-semantic-matching-fever.pdf) |
-| Graph/evidence aggregation context | Use graph context only after pairwise baseline | [GEAR](../../../../surveys/papers/arxiv-1908-01843-gear.pdf), [KGAT](../../../../surveys/papers/arxiv-1910-09796-kgat.pdf) |
-| Compact verifier approach | Prefer small trainable heads over giant judge models | [MiniCheck](../../../../surveys/papers/arxiv-2404-10774-minicheck.pdf) |
+| Semantic matching for evidence pairs | Capture paraphrase and semantic dependence | [Neural semantic matching for FEVER](https://arxiv.org/abs/1811.07039) |
+| Graph/evidence aggregation context | Use graph context only after pairwise baseline | [GEAR](https://arxiv.org/abs/1908.01843), [KGAT](https://arxiv.org/abs/1910.09796) |
+| Compact verifier approach | Prefer small trainable heads over giant judge models | [MiniCheck](https://arxiv.org/abs/2404.10774) |
 | Caution around similarity | Semantic similarity is not equivalent to dependence | Survey synthesis on supportiveness, conflict, and citation audit |
 
 ## Training and Splitting

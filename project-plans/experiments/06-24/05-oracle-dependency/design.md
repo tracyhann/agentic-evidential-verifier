@@ -43,7 +43,7 @@ Provide a deterministic upper-bound dependency signal for the first experiment. 
 | --- | --- | --- |
 | Oracle upper-bound evaluation | Separate fusion correctness from dependency learning | Standard ablation logic used across verification systems such as FEVER pipelines |
 | Evidence communities | Treat dependent evidence as one effective evidence unit | Related to minimal evidence groups in the [survey](../../../../surveys/related-works.md) |
-| Explicit conflict handling | Do not collapse opposing independent evidence into one averaged score | Conflict/cherry-picking motivation in [AVeriTeC](../../../../surveys/papers/arxiv-2305-13117-averitec.pdf) |
+| Explicit conflict handling | Do not collapse opposing independent evidence into one averaged score | Conflict/cherry-picking motivation in [AVeriTeC](https://arxiv.org/abs/2305.13117) |
 
 ## Non-Goals
 

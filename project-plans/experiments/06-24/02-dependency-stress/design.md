@@ -39,7 +39,7 @@ Generate controlled perturbations that expose whether an evidential fusion metho
 | Method choice | Use here | Citation |
 | --- | --- | --- |
 | Evidence perturbation as diagnostic evaluation | Measure model behavior under controlled evidence changes | Related to contrastive and revision-based verification such as VitaminC in the [survey](../../../../surveys/related-works.md) |
-| Evidence sufficiency and conflict as explicit phenomena | Stress support, insufficiency, and conflict separately | [AVeriTeC](../../../../surveys/papers/arxiv-2305-13117-averitec.pdf) and AVeriTeC shared task notes in the [survey](../../../../surveys/related-works.md) |
+| Evidence sufficiency and conflict as explicit phenomena | Stress support, insufficiency, and conflict separately | [AVeriTeC](https://arxiv.org/abs/2305.13117) and AVeriTeC shared task notes in the [survey](../../../../surveys/related-works.md) |
 | Caution around decomposition/paraphrase | Do not assume generated subclaims always preserve meaning | Decomposition caveats in the [survey](../../../../surveys/related-works.md) |
 | Minimal evidence groups | Prefer small complete evidence units over piles of snippets | Minimal evidence group discussion in the [survey](../../../../surveys/related-works.md) |
 

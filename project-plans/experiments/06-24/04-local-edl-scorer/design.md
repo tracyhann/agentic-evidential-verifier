@@ -26,7 +26,7 @@ Independent conflict is primarily a fusion-level phenomenon. The local `conflict
 | Predictive probability | `p_k = alpha_k / S` |
 | Vacuity proxy | `K / S`, where `K` is the number of states |
 
-This follows the standard EDL move of predicting Dirichlet concentration parameters rather than only softmax probabilities. See [Sensoy et al. 2018](../../../../surveys/papers/neurips-2018-sensoy-edl-classification.pdf) and the subjective-logic mapping in [Josang](../../../../surveys/papers/springer-josang-2016-subjective-logic-chapter.pdf).
+This follows the standard EDL move of predicting Dirichlet concentration parameters rather than only softmax probabilities. See [Sensoy et al. 2018](https://arxiv.org/abs/1806.01768) and the subjective-logic mapping in [Josang](https://link.springer.com/chapter/10.1007/978-3-319-42337-1_4).
 
 ## Training Modes
 
@@ -40,7 +40,7 @@ This follows the standard EDL move of predicting Dirichlet concentration paramet
 
 | Loss | Recommended use | Citation / rationale |
 | --- | --- | --- |
-| EDL classification loss | Main learned EDL scorer | [Sensoy et al.](../../../../surveys/papers/neurips-2018-sensoy-edl-classification.pdf) |
+| EDL classification loss | Main learned EDL scorer | [Sensoy et al.](https://arxiv.org/abs/1806.01768) |
 | Risk at Dirichlet mean | Ablation if EDL loss is unstable | Related to simpler plug-in EDL losses discussed in the [survey](../../../../surveys/related-works.md) |
 | KL or evidence regularization | Optional, carefully reported | EDL repair literature cautions that loss design affects uncertainty semantics |
 | Cross-entropy softmax | Baseline | Tests whether EDL evidence mass is necessary |
@@ -49,9 +49,9 @@ This follows the standard EDL move of predicting Dirichlet concentration paramet
 
 | Concern | Design response |
 | --- | --- |
-| EDL uncertainty may not be faithful epistemic uncertainty | Report evidence mass and calibration behavior, not solved epistemic uncertainty. See [Bengs et al.](../../../../surveys/papers/pmlr-bengs-2023-pitfalls-second-order-loss.pdf), [Juergens et al.](../../../../surveys/papers/pmlr-juergens-2024-relative-epistemic-edl.pdf), and [Shen et al.](../../../../surveys/papers/neurips-2024-mirage-edl.pdf). |
-| Calibration can fail under shift | Evaluate clean vs dependency-shifted conditions. See [Ovadia et al.](../../../../surveys/papers/neurips-2019-ovadia-uncertainty-shift.pdf). |
-| Density-aware alternatives exist | Keep PostNet/Prior Network style models as future baselines if local EDL is too brittle. See [Prior Networks](../../../../surveys/papers/arxiv-1802-10501-prior-networks.pdf) and [Posterior Networks](../../../../surveys/papers/arxiv-2006-09239-posterior-networks.pdf). |
+| EDL uncertainty may not be faithful epistemic uncertainty | Report evidence mass and calibration behavior, not solved epistemic uncertainty. See [Bengs et al.](https://arxiv.org/abs/2203.06102), [Juergens et al.](https://arxiv.org/abs/2402.09056), and [Shen et al.](https://arxiv.org/abs/2402.06160). |
+| Calibration can fail under shift | Evaluate clean vs dependency-shifted conditions. See [Ovadia et al.](https://arxiv.org/abs/1906.02530). |
+| Density-aware alternatives exist | Keep PostNet/Prior Network style models as future baselines if local EDL is too brittle. See [Prior Networks](https://arxiv.org/abs/1802.10501) and [Posterior Networks](https://arxiv.org/abs/2006.09239). |
 
 ## Acceptance Criteria
 

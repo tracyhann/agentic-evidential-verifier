@@ -27,10 +27,10 @@ This is not the long-horizon trace-reasoning experiment yet. Long-horizon traces
 | Design pressure | Survey support | Consequence for this experiment |
 | --- | --- | --- |
 | Apparent evidence is not necessarily justified support | Cross-cutting synthesis in the [related works survey](../../../../surveys/related-works.md) | Evaluate supportiveness and evidence mass, not citation count |
-| AVeriTeC stresses real-world evidence sufficiency and conflict | [AVeriTeC](../../../../surveys/papers/arxiv-2305-13117-averitec.pdf) | Use AVeriTeC-style target/evidence examples when available |
-| FEVER is useful but cleaner than real-world verification | [FEVER](../../../../surveys/papers/acl-N18-1074-fever.pdf) | Use FEVER only for optional local scorer pretraining |
-| EDL gives convenient single-pass evidence scores but needs cautious interpretation | [Sensoy et al. 2018](../../../../surveys/papers/neurips-2018-sensoy-edl-classification.pdf), [Bengs et al.](../../../../surveys/papers/pmlr-bengs-2023-pitfalls-second-order-loss.pdf), [Juergens et al.](../../../../surveys/papers/pmlr-juergens-2024-relative-epistemic-edl.pdf), [Shen et al.](../../../../surveys/papers/neurips-2024-mirage-edl.pdf) | Claim corrected evidence mass and calibration behavior, not solved epistemic uncertainty |
-| Subjective logic connects evidence mass to Dirichlet opinions | [Josang subjective logic chapter](../../../../surveys/papers/springer-josang-2016-subjective-logic-chapter.pdf) | Use Dirichlet concentration as the measured mass object |
+| AVeriTeC stresses real-world evidence sufficiency and conflict | [AVeriTeC](https://arxiv.org/abs/2305.13117) | Use AVeriTeC-style target/evidence examples when available |
+| FEVER is useful but cleaner than real-world verification | [FEVER](https://arxiv.org/abs/1803.05355) | Use FEVER only for optional local scorer pretraining |
+| EDL gives convenient single-pass evidence scores but needs cautious interpretation | [Sensoy et al. 2018](https://arxiv.org/abs/1806.01768), [Bengs et al.](https://arxiv.org/abs/2203.06102), [Juergens et al.](https://arxiv.org/abs/2402.09056), [Shen et al.](https://arxiv.org/abs/2402.06160) | Claim corrected evidence mass and calibration behavior, not solved epistemic uncertainty |
+| Subjective logic connects evidence mass to Dirichlet opinions | [Josang subjective logic chapter](https://link.springer.com/chapter/10.1007/978-3-319-42337-1_4) | Use Dirichlet concentration as the measured mass object |
 
 ## Scope Boundaries
 

@@ -27,11 +27,11 @@ Show that the observed effect is not a trivial artifact of one implementation. B
 
 | Method | Why include it | Citation |
 | --- | --- | --- |
-| Evidence-aware verifier | Tests against evidence-conditioned rather than claim-only models | [DeClarE](../../../../surveys/papers/arxiv-1809-06416-declare.pdf) |
-| Compact grounded checker | Practical baseline if a small verifier is needed | [MiniCheck](../../../../surveys/papers/arxiv-2404-10774-minicheck.pdf) |
-| Citation/source support audit | Motivates checking supportiveness instead of link presence | [SourceCheckup](../../../../surveys/papers/nature-sourcecheckup-2025.pdf) and survey synthesis |
-| MC dropout / ensemble-style uncertainty | Optional uncertainty baseline if training budget allows | [Gal and Ghahramani](../../../../surveys/papers/pmlr-gal-2016-dropout-bayesian.pdf), [Ovadia et al.](../../../../surveys/papers/neurips-2019-ovadia-uncertainty-shift.pdf) |
-| Prior/PostNet-style single-pass uncertainty | Future stronger uncertainty baseline | [Prior Networks](../../../../surveys/papers/arxiv-1802-10501-prior-networks.pdf), [Posterior Networks](../../../../surveys/papers/arxiv-2006-09239-posterior-networks.pdf) |
+| Evidence-aware verifier | Tests against evidence-conditioned rather than claim-only models | [DeClarE](https://arxiv.org/abs/1809.06416) |
+| Compact grounded checker | Practical baseline if a small verifier is needed | [MiniCheck](https://arxiv.org/abs/2404.10774) |
+| Citation/source support audit | Motivates checking supportiveness instead of link presence | [SourceCheckup](https://arxiv.org/abs/2402.02008) and survey synthesis |
+| MC dropout / ensemble-style uncertainty | Optional uncertainty baseline if training budget allows | [Gal and Ghahramani](https://arxiv.org/abs/1506.02142), [Ovadia et al.](https://arxiv.org/abs/1906.02530) |
+| Prior/PostNet-style single-pass uncertainty | Future stronger uncertainty baseline | [Prior Networks](https://arxiv.org/abs/1802.10501), [Posterior Networks](https://arxiv.org/abs/2006.09239) |
 
 ## Baseline Input Policy
 

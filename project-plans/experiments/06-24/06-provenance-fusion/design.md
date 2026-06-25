@@ -31,16 +31,16 @@ Compare naive EDL evidence summation against provenance-corrected fusion. This i
 | Duplicate support and no independent refute | Do not add conflict mass |
 | Semantic similarity but different source and opposite stance | Preserve separate communities |
 
-The conflict rule is inspired by Dempster-Shafer and subjective-logic treatments of belief mass and conflict, but implemented as a simple first-experiment mechanism. See [Josang](../../../../surveys/papers/springer-josang-2016-subjective-logic-chapter.pdf) and [Denoeux](../../../../surveys/papers/denoeux-smc2000-evidential-neural-classification.pdf).
+The conflict rule is inspired by Dempster-Shafer and subjective-logic treatments of belief mass and conflict, but implemented as a simple first-experiment mechanism. See [Josang](https://link.springer.com/chapter/10.1007/978-3-319-42337-1_4) and [Denoeux](https://doi.org/10.1109/72.839005).
 
 ## Established Method Choices
 
 | Method choice | Use here | Citation |
 | --- | --- | --- |
-| Dirichlet evidence aggregation | Represent total evidence through concentration | [Sensoy et al.](../../../../surveys/papers/neurips-2018-sensoy-edl-classification.pdf) |
-| Subjective logic interpretation | Treat evidence mass, uncertainty, and base rates explicitly | [Josang](../../../../surveys/papers/springer-josang-2016-subjective-logic-chapter.pdf) |
-| Multi-evidence graph reasoning motivation | Evidence pieces interact, so aggregation structure matters | [GEAR](../../../../surveys/papers/arxiv-1908-01843-gear.pdf) and [KGAT](../../../../surveys/papers/arxiv-1910-09796-kgat.pdf) |
-| Cautious uncertainty claim | Report corrected mass and calibration, not faithful epistemic decomposition | [Juergens et al.](../../../../surveys/papers/pmlr-juergens-2024-relative-epistemic-edl.pdf) and [Shen et al.](../../../../surveys/papers/neurips-2024-mirage-edl.pdf) |
+| Dirichlet evidence aggregation | Represent total evidence through concentration | [Sensoy et al.](https://arxiv.org/abs/1806.01768) |
+| Subjective logic interpretation | Treat evidence mass, uncertainty, and base rates explicitly | [Josang](https://link.springer.com/chapter/10.1007/978-3-319-42337-1_4) |
+| Multi-evidence graph reasoning motivation | Evidence pieces interact, so aggregation structure matters | [GEAR](https://arxiv.org/abs/1908.01843) and [KGAT](https://arxiv.org/abs/1910.09796) |
+| Cautious uncertainty claim | Report corrected mass and calibration, not faithful epistemic decomposition | [Juergens et al.](https://arxiv.org/abs/2402.09056) and [Shen et al.](https://arxiv.org/abs/2402.06160) |
 
 ## Metrics Emitted by Fusion
 

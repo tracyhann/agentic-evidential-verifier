@@ -27,7 +27,7 @@ Measure whether corrected fusion fixes the specific failure mode: artificial evi
 | Risk-coverage / AURC | Selective behavior if abstention is evaluated |
 | Vacuity response | Whether missing evidence increases uncertainty |
 
-Calibration under shift is a known weakness for uncertainty methods, so the clean/stress split should be explicit. See [Ovadia et al.](../../../../surveys/papers/neurips-2019-ovadia-uncertainty-shift.pdf).
+Calibration under shift is a known weakness for uncertainty methods, so the clean/stress split should be explicit. See [Ovadia et al.](https://arxiv.org/abs/1906.02530).
 
 ## Required Plots
 
@@ -65,7 +65,7 @@ These thresholds are for deciding whether the first experiment is strong enough 
 
 | Evaluation concern | Citation |
 | --- | --- |
-| Evidence-grounded verdicts matter more than label-only accuracy | [FEVER](../../../../surveys/papers/acl-N18-1074-fever.pdf), [AVeriTeC shared task](../../../../surveys/papers/acl-2024-fever-1-1-averitec-shared-task.pdf) |
-| Calibration must be tested under shift | [Ovadia et al.](../../../../surveys/papers/neurips-2019-ovadia-uncertainty-shift.pdf) |
-| EDL scores should be interpreted cautiously | [Juergens et al.](../../../../surveys/papers/pmlr-juergens-2024-relative-epistemic-edl.pdf), [Shen et al.](../../../../surveys/papers/neurips-2024-mirage-edl.pdf) |
-| Citation/support audit requires supportiveness and completeness | [SourceCheckup](../../../../surveys/papers/nature-sourcecheckup-2025.pdf) and the survey synthesis |
+| Evidence-grounded verdicts matter more than label-only accuracy | [FEVER](https://arxiv.org/abs/1803.05355), [AVeriTeC shared task](https://aclanthology.org/2024.fever-1.1/) |
+| Calibration must be tested under shift | [Ovadia et al.](https://arxiv.org/abs/1906.02530) |
+| EDL scores should be interpreted cautiously | [Juergens et al.](https://arxiv.org/abs/2402.09056), [Shen et al.](https://arxiv.org/abs/2402.06160) |
+| Citation/support audit requires supportiveness and completeness | [SourceCheckup](https://arxiv.org/abs/2402.02008) and the survey synthesis |
