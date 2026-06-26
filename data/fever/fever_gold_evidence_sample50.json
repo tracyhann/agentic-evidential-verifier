@@ -1,0 +1,727 @@
+[
+  {
+    "claim": "The number of new cases of shingles per year extends from 1.2\u20133.4 per 1,000 among healthy individuals.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Shingles",
+        "31",
+        "The number of new cases per year ranges from 1.2 -- 3.4 per 1,000 among healthy individuals to 3.9 -- 11.8 per 1,000 among those older than 65 years of age ."
+      ]
+    ],
+    "id": "98faa551d5973b62591e0835bf898d84",
+    "verifiable": "VERIFIABLE",
+    "original_id": 123397
+  },
+  {
+    "claim": "Gabrielle Union was in a movie.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Gabrielle_Union",
+        "8",
+        "She co-starred in film The Birth of a Nation -LRB- 2016 -RRB- , and next appeared in Almost Christmas -LRB- 2016 -RRB- and Sleepless -LRB- 2017 -RRB- ."
+      ]
+    ],
+    "id": "7a332faa8aee470aa820506ccc38063e",
+    "verifiable": "VERIFIABLE",
+    "original_id": 930
+  },
+  {
+    "claim": "Eleveneleven was founded by a chef.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Eleveneleven",
+        "0",
+        "eleveneleven is a record label founded in 2010 by Mike Hamlin , Ellen DeGeneres and her production company , A Very Good Production , in association with longtime affiliate Warner Bros. ."
+      ]
+    ],
+    "id": "c457e9fef2f45fc423cbdb67ff321f67",
+    "verifiable": "VERIFIABLE",
+    "original_id": 213765
+  },
+  {
+    "claim": "Cosmos: A Spacetime Odyssey secured studio support thanks to Seth MacFarlane.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Seth_MacFarlane",
+        "21",
+        "MacFarlane served as executive producer of Cosmos : A Spacetime Odyssey , an update of the 1980s Carl Sagan -- hosted Cosmos series , hosted by Neil deGrasse Tyson ."
+      ]
+    ],
+    "id": "3adeacf2a6e566c56d0e59b87a9b5ba2",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 127497
+  },
+  {
+    "claim": "The World According to Paris starred Hilton's then-girlfriend.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "The_World_According_to_Paris",
+        "4",
+        "It was filmed from November 2010 , with Hilton 's court-ordered community service stemming from her arrest in Las Vegas , Nevada for cocaine possession , to February 2011 , with her birthday party , the series co-starred Brooke Mueller , Lexi Dreyfus , Jennifer Rovero , Allison Melnick , Brooke Brinson -LRB- daughter of Kim Richards -RRB- , Hilton 's then-boyfriend Cy Waits , and Kathy Hilton ."
+      ]
+    ],
+    "id": "9c8a6e97bdaff4043800b19bff223425",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 78717
+  },
+  {
+    "claim": "The Germanic peoples are also called Gothic.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Germanic_peoples",
+        "0",
+        "The Germanic peoples -LRB- also called Teutonic , Suebian , or Gothic in older literature -RRB- are an Indo-European ethno-linguistic group of Northern European origin ."
+      ]
+    ],
+    "id": "2b1a06bf2bf55aa244ab1aeba99d7f87",
+    "verifiable": "VERIFIABLE",
+    "original_id": 7216
+  },
+  {
+    "claim": "Margot Kidder is a person.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Margot_Kidder",
+        "15",
+        "In 2005 , Kidder became a naturalized U.S. citizen ."
+      ]
+    ],
+    "id": "30e9c4bf20a1be3959f53da9bff9c0e6",
+    "verifiable": "VERIFIABLE",
+    "original_id": 121912
+  },
+  {
+    "claim": "Chokher Bali was nominated for a Golden Leopard in 2003.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Chokher_Bali_-LRB-film-RRB-",
+        "10",
+        "Chokher Bali won the National Film Award for Best Feature Film in Bengali and was nominated for the Golden Leopard -LRB- Best Film -RRB- award at the Locarno International Film Festival in 2003 ."
+      ]
+    ],
+    "id": "d19d8e6578b0b570868411962dc519f8",
+    "verifiable": "VERIFIABLE",
+    "original_id": 67353
+  },
+  {
+    "claim": "Usain Bolt won at the Olympics.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Usain_Bolt",
+        "9",
+        "Bolt is the only sprinter to win Olympic 100 m and 200 m titles at three consecutive olympics -LRB- 2008 , 2012 and 2016 -RRB- , a feat referred to as the `` triple double . ''"
+      ]
+    ],
+    "id": "756d51c8e7081dcf0414ad5726baa473",
+    "verifiable": "VERIFIABLE",
+    "original_id": 4384
+  },
+  {
+    "claim": "The industry that the company The New York Times is part of is declining.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "The_New_York_Times",
+        "0",
+        "The New York Times -LRB- sometimes abbreviated NYT and The Times -RRB- is an American daily newspaper , founded and continuously published in New York City since September 18 , 1851 , by The New York Times Company ."
+      ],
+      [
+        "Newspaper",
+        "31",
+        "The late 2000s -- early 2010s global recession , combined with the rapid growth of free web-based alternatives , has helped cause a decline in advertising and circulation , as many papers had to retrench operations to stanch the losses ."
+      ]
+    ],
+    "id": "8430f10423efc197e2a9beb002251800",
+    "verifiable": "VERIFIABLE",
+    "original_id": 30661
+  },
+  {
+    "claim": "Life After Death is by Eminem.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Life_After_Death",
+        "1",
+        "A double album , it was released posthumously following his death on March 9 , 1997 ."
+      ],
+      [
+        "Eminem",
+        "0",
+        "Marshall Bruce Mathers III -LRB- born October 17 , 1972 -RRB- , known professionally as Eminem -LRB- often stylized as EMIN\u018eM -RRB- , is an American rapper , record producer , and actor ."
+      ]
+    ],
+    "id": "386a33689b34c7efdd4105b038169fd4",
+    "verifiable": "VERIFIABLE",
+    "original_id": 68813
+  },
+  {
+    "claim": "The Coen brothers were the directors of Fargo.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Coen_brothers",
+        "7",
+        "They have been nominated for thirteen Academy Awards together , and individually for one award each , winning Best Original Screenplay for Fargo and Best Picture , Best Director and Best Adapted Screenplay for No Country for Old Men ."
+      ],
+      [
+        "Fargo_-LRB-film-RRB-",
+        "4",
+        "Fargo premiered at the 1996 Cannes Film Festival , where Joel Coen won the festival 's Prix de la mise en sc\u00e8ne -LRB- Best Director Award -RRB- and the film was nominated for the Palme d'Or ."
+      ]
+    ],
+    "id": "c49688b737ab9185f8c0ec90d5f0e074",
+    "verifiable": "VERIFIABLE",
+    "original_id": 148089
+  },
+  {
+    "claim": "Bob Arum is from New York.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Joseph_Serrano",
+        "14",
+        "Serrano then awaited a relatively long time to make a decision as far as to which promoter he would sign with as a professional fighter , but he finally decided to sign with Bob Arum and Arum 's Top Rank company ."
+      ]
+    ],
+    "id": "ff9cb8f95bcb3a3a8a4665920d98b868",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 81490
+  },
+  {
+    "claim": "Lance Armstrong had a puppy.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "L.A._Confidentiel",
+        "0",
+        "L.A. Confidentiel : Les secrets de Lance Armstrong -LRB- L.A. Confidential : Lance Armstrong 's Secrets -RRB- is a book by sports journalist Pierre Ballester and The Sunday Times sports correspondent David Walsh ."
+      ]
+    ],
+    "id": "b817039ca37a4305014dbc341b9e0302",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 90740
+  },
+  {
+    "claim": "Sparta won the Peloponnesian War at the great cost of five billion lives.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Peloponnesian_War",
+        "0",
+        "The Peloponnesian War -LRB- 431 -- 404 BC -RRB- was an ancient Greek war fought by Athens and its empire against the Peloponnesian League led by Sparta ."
+      ]
+    ],
+    "id": "dc74d356ae56e12815a407d443449de7",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 140555
+  },
+  {
+    "claim": "Sister Act grossed $231 million worldwide.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Sister_Act",
+        "5",
+        "One of the most financially successful comedies of the early 1990s , grossing $ 231 million worldwide , the film was rated # 83 on Bravo 's The 100 Funniest Movies list ."
+      ]
+    ],
+    "id": "0dc77cb5eb6def972ebe84fb2deaadff",
+    "verifiable": "VERIFIABLE",
+    "original_id": 63736
+  },
+  {
+    "claim": "Tennis is not a sport.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Tennis",
+        "18",
+        "Tennis is played by millions of recreational players and is also a popular worldwide spectator sport ."
+      ]
+    ],
+    "id": "4bfe2ee1a52a4015fce53de9500fdc27",
+    "verifiable": "VERIFIABLE",
+    "original_id": 113093
+  },
+  {
+    "claim": "NSYNC was a vocal group that formed in 1998.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "NSYNC",
+        "0",
+        "NSYNC -LRB- sometimes stylized as * NSYNC or 'N Sync -RRB- was an American boy band formed in Orlando , Florida in 1995 and launched in Germany by BMG Ariola Munich ."
+      ]
+    ],
+    "id": "f59461a452fc8b956d99f908e70446d6",
+    "verifiable": "VERIFIABLE",
+    "original_id": 15934
+  },
+  {
+    "claim": "Kick-Ass is a horror film.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Kick-Ass_-LRB-film-RRB-",
+        "0",
+        "Kick-Ass is a 2010 British-American superhero black comedy film based on the comic book of the same name by Mark Millar and John Romita , Jr. ."
+      ]
+    ],
+    "id": "5a159de0ab634446599269dd95e6e618",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 213881
+  },
+  {
+    "claim": "Boeing 737s served the same markets that 757 airliners filled previously.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Boeing_737",
+        "20",
+        "Many 737s serve markets previously filled by 707 , 727 , 757 , DC-9 , and MD-80 / MD-90 airliners , and the aircraft currently competes primarily with the Airbus A320 family ."
+      ]
+    ],
+    "id": "c2baaa26bb8dcc08ca25a7e843525c68",
+    "verifiable": "VERIFIABLE",
+    "original_id": 17171
+  },
+  {
+    "claim": "Sindh borders Indian states and is in India.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Sindh",
+        "12",
+        "Sindh is home to a large portion of Pakistan 's industrial sector and contains two of Pakistan 's commercial seaports -- Port Bin Qasim and the Karachi Port ."
+      ]
+    ],
+    "id": "fef3a85fd3dc1430e12075459b310136",
+    "verifiable": "VERIFIABLE",
+    "original_id": 150123
+  },
+  {
+    "claim": "Jimmy Carter was a king.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Electoral_history_of_Jimmy_Carter",
+        "24",
+        "Chevene King - 70,424 -LRB- 8.82 % -RRB-"
+      ]
+    ],
+    "id": "37e521b03cb79bb2267fac1bf19e928c",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 156873
+  },
+  {
+    "claim": "Sean Connery acted in a movie.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Sean_Connery",
+        "4",
+        "Connery was the first actor to portray the character James Bond in film , starring in seven Bond films between 1962 and 1983 ."
+      ]
+    ],
+    "id": "c196aa24774b726467736a4218f61826",
+    "verifiable": "VERIFIABLE",
+    "original_id": 149363
+  },
+  {
+    "claim": "Views had the album \"Pop Style.\"",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Views_-LRB-album-RRB-",
+        "7",
+        "The album was supported by five singles : `` Hotline Bling '' -LRB- which was included as a bonus track -RRB- , `` One Dance '' featuring Wizkid and Kyla , `` Pop Style '' featuring The Throne -LRB- Jay Z and Kanye West -RRB- , `` Controlla '' and `` Too Good '' featuring Rihanna ."
+      ]
+    ],
+    "id": "f56a8c3612dbcd68c40c2cd673d2ff6e",
+    "verifiable": "VERIFIABLE",
+    "original_id": 93760
+  },
+  {
+    "claim": "Joan Cusack was in a film.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Joan_Cusack",
+        "2",
+        "She is also known as the voice of Jessie in the Toy Story franchise ."
+      ],
+      [
+        "Jessie_-LRB-Toy_Story-RRB-",
+        "0",
+        "Jessie The Yodeling Cowgirl is a fictional character from the films Toy Story 2 and Toy Story 3 ."
+      ]
+    ],
+    "id": "f9adb559e5c74f10d19de5b524a8b269",
+    "verifiable": "VERIFIABLE",
+    "original_id": 201178
+  },
+  {
+    "claim": "Gianluigi Buffon has won football titles.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Gianluigi_Buffon",
+        "11",
+        "After winning two more consecutive league titles in 2005 and 2006 , the club were later stripped of these titles and relegated due to their involvement in the 2006 Italian football scandal ."
+      ]
+    ],
+    "id": "f5aa610ac6c3fc65ae2265092593195c",
+    "verifiable": "VERIFIABLE",
+    "original_id": 179000
+  },
+  {
+    "claim": "Basic Instinct only has a theatrical cut and a shorter cut for television viewing.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Basic_Instinct",
+        "11",
+        "Several versions of the film have been released on videocassette , DVD , and Blu-ray including a director 's cut with extended footage previously unseen in North American cinemas ."
+      ]
+    ],
+    "id": "dbea5ddd34dcd5264bef702ed2319813",
+    "verifiable": "VERIFIABLE",
+    "original_id": 149321
+  },
+  {
+    "claim": "Kazakhstan is in Central Asia and Eastern Indiana.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Indiana",
+        "7",
+        "Since its founding as a territory , settlement patterns in Indiana have reflected regional cultural segmentation present in the Eastern United States ; the state 's northernmost tier was settled primarily by people from New England and New York , Central Indiana by migrants from the Mid-Atlantic states and from adjacent Ohio , and Southern Indiana by settlers from the Southern states , particularly Kentucky and Tennessee ."
+      ]
+    ],
+    "id": "efcbb2984823442b80d1f32aa4b3eb0e",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 178532
+  },
+  {
+    "claim": "Aaron Carter is solely Canadian.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Aaron_Carter",
+        "4",
+        "Born in Tampa , Florida , Carter began performing at age seven and released his self-titled debut album in 1997 ."
+      ]
+    ],
+    "id": "04be977529662f069091cd1bc51b3a0d",
+    "verifiable": "VERIFIABLE",
+    "original_id": 202649
+  },
+  {
+    "claim": "As of June 2014, Eminem had sold 45.1 million albums.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Eminem",
+        "3",
+        "With US sales of 45.1 million albums and 42 million tracks as of June 2014 , Eminem is the second best-selling male artist of the Nielsen SoundScan era , the sixth best-selling artist in the United States and the best-selling hip-hop artist ."
+      ]
+    ],
+    "id": "f1389b699ded65a10167d501501404d5",
+    "verifiable": "VERIFIABLE",
+    "original_id": 12505
+  },
+  {
+    "claim": "Nike had a revenue of over 24 billion dollars in 2012.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Nike,_Inc.",
+        "2",
+        "It is one of the world 's largest suppliers of athletic shoes and apparel and a major manufacturer of sports equipment , with revenue in excess of US$ 24.1 billion in its fiscal year 2012 -LRB- ending May 31 , 2012 -RRB- ."
+      ]
+    ],
+    "id": "4b97a8cf81c6bc466129b2e4632fb270",
+    "verifiable": "VERIFIABLE",
+    "original_id": 54291
+  },
+  {
+    "claim": "Qatar is a language.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Qatar",
+        "2",
+        "A strait in the Persian Gulf separates Qatar from the nearby island country of Bahrain , as well as sharing maritime borders with the United Arab Emirates and Iran ."
+      ]
+    ],
+    "id": "a77167509987509af1d5c8ad49d457f3",
+    "verifiable": "VERIFIABLE",
+    "original_id": 63700
+  },
+  {
+    "claim": "Quentin Tarantino makes movies.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Quentin_Tarantino",
+        "7",
+        "Its popularity was boosted by his second film , Pulp Fiction -LRB- 1994 -RRB- , a black comedy crime film that was a major success both among critics and audiences ."
+      ]
+    ],
+    "id": "cc6db42483b151df382541eac224531c",
+    "verifiable": "VERIFIABLE",
+    "original_id": 27180
+  },
+  {
+    "claim": "A Wrinkle in Time was directed by Ava Duvernay.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "This_Is_the_Life_-LRB-2008_film-RRB-",
+        "0",
+        "This is the Life is a 2008 documentary film directed by Ava DuVernay , which chronicles the alternative hip hop movement that flourished in 1990s Los Angeles and its legendary center , the Good Life Cafe ."
+      ]
+    ],
+    "id": "ac60e356f69636c2f201c602759f0817",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 30075
+  },
+  {
+    "claim": "Tim Rice collaborated with members of ABBA and he was American.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Tim_Rice",
+        "0",
+        "Sir Timothy Miles Bindon `` Tim '' Rice -LRB- born 10 November 1944 -RRB- is an English author and Academy Award , Golden Globe Award , Tony Award , and Grammy Award-winning lyricist ."
+      ]
+    ],
+    "id": "0778886bceb6a0f48ad728ef9764488a",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 208824
+  },
+  {
+    "claim": "Ulysses S. Grant worked with George Washington.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Ulysses_S._Grant",
+        "0",
+        "Ulysses S. Grant -LRB- born Hiram Ulysses Grant ; April 27 , 1822 -- July 23 , 1885 -RRB- was the 18th President of the United States -LRB- 1869 -- 77 -RRB- ."
+      ],
+      [
+        "George_Washington",
+        "0",
+        "George Washington -LRB- -LSB- \u02c8d\u0292\u0254\u0279d\u0292_\u02c8w\u0252\u0283\u026a\u014bt\u0259n -RSB- -- , 1799 -RRB- was an American politician and soldier who served as the first President of the United States from 1789 to 1797 and was one of the Founding Fathers of the United States ."
+      ]
+    ],
+    "id": "23ef5f89289e6bf8ac3c43d78530ba82",
+    "verifiable": "VERIFIABLE",
+    "original_id": 132157
+  },
+  {
+    "claim": "Tokyo is Japan's seat of government.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Tokyo",
+        "4",
+        "Formerly known as Edo , it has been the de facto seat of government since 1603 when Shogun Tokugawa Ieyasu made the city his headquarters ."
+      ]
+    ],
+    "id": "5a96d2f37e5913285aa0cd30db5766c1",
+    "verifiable": "VERIFIABLE",
+    "original_id": 16897
+  },
+  {
+    "claim": "The Formula (1980 film) is an American mystery film.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "The_Formula_-LRB-1980_film-RRB-",
+        "0",
+        "The Formula is a 1980 American mystery film directed by John G. Avildsen and released by Metro-Goldwyn-Mayer ."
+      ]
+    ],
+    "id": "1569be12fe20639dd5ae2d1737f6666c",
+    "verifiable": "VERIFIABLE",
+    "original_id": 211468
+  },
+  {
+    "claim": "Anne Bancroft was the winner of an Oscar.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Anne_Bancroft",
+        "6",
+        "She won both an Oscar for her work in the film , and a Tony for the same role in the play ."
+      ]
+    ],
+    "id": "6fec787ee1580bfb816d801900e8a074",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 157264
+  },
+  {
+    "claim": "Houston is located in Southeast Texas.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Houston",
+        "2",
+        "Located in Southeast Texas near the Gulf of Mexico , it is the principal city of the Greater Houston metro area , which is the fifth-most populated MSA in the United States ."
+      ]
+    ],
+    "id": "2acbaafdb1cc0b4bbf22e6269072c9c3",
+    "verifiable": "VERIFIABLE",
+    "original_id": 12350
+  },
+  {
+    "claim": "Sportsman of the Year has been awarded to Michael Schumacher.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Michael_Schumacher",
+        "2",
+        "He was named Laureus World Sportsman of the Year twice ."
+      ]
+    ],
+    "id": "75dca64ec80e4f6dfe94f814035e0644",
+    "verifiable": "VERIFIABLE",
+    "original_id": 27463
+  },
+  {
+    "claim": "Dileep acted in a film.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Dileep_-LRB-actor-RRB-",
+        "8",
+        "Films such as Sallapam -LRB- 1996 -RRB- , Ee Puzhayum Kadannu -LRB- 1997 -RRB- , Punjabi House -LRB- 1998 -RRB- , Udayapuram Sulthan -LRB- 1999 -RRB- , and Chandranudikkunna Dikhil -LRB- 1999 -RRB- established his status as a prominent actor during the late-1990s ."
+      ]
+    ],
+    "id": "67471199b978c8881c66e7929ac6d024",
+    "verifiable": "VERIFIABLE",
+    "original_id": 111136
+  },
+  {
+    "claim": "Justin Bieber's fourth album came out in 2017.",
+    "label": "REFUTES",
+    "evidence": [
+      [
+        "Justin_Bieber",
+        "11",
+        "His fourth studio album Purpose was released in November 2015 , spawning three number one singles : `` What Do You Mean ? ''"
+      ]
+    ],
+    "id": "1e1541f0ab6a39f6f64789604fc54a91",
+    "verifiable": "VERIFIABLE",
+    "original_id": 76175
+  },
+  {
+    "claim": "Las Vegas is renowned in Europe and South America.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Las_Vegas",
+        "2",
+        "Las Vegas is an internationally renowned major resort city known primarily for its gambling , shopping , fine dining , entertainment , and nightlife ."
+      ]
+    ],
+    "id": "a8627c5bbf1f197bf723d0d7d9680cd2",
+    "verifiable": "VERIFIABLE",
+    "original_id": 123960
+  },
+  {
+    "claim": "Michelle Williams received a film nomination.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Michelle_Williams_-LRB-actress-RRB-",
+        "8",
+        "She won a Golden Globe and an Independent Spirit Award for her portrayal of Marilyn Monroe in My Week with Marilyn -LRB- 2011 -RRB- , which also garnered her BAFTA , SAG , and Academy Award nominations ."
+      ]
+    ],
+    "id": "12c267349ae84700aedd95e7dbd6979b",
+    "verifiable": "VERIFIABLE",
+    "original_id": 38635
+  },
+  {
+    "claim": "Carmelo Anthony plays basketball.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Carmelo_Anthony",
+        "14",
+        "He is the United States Olympic men 's national basketball team all-time leading scorer , leader in rebounds and games played ."
+      ]
+    ],
+    "id": "67c9f6c5beeed7763d837889b4b35c07",
+    "verifiable": "VERIFIABLE",
+    "original_id": 84538
+  },
+  {
+    "claim": "Scabies is an entity.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Scabies",
+        "0",
+        "Scabies , previously known as the seven-year itch , is a contagious skin infestation by the mite Sarcoptes scabiei ."
+      ]
+    ],
+    "id": "891ac0a7e1013f2152d1788e351335d5",
+    "verifiable": "VERIFIABLE",
+    "original_id": 147992
+  },
+  {
+    "claim": "Lincoln Motor Company was named by Henry M. Leland.",
+    "label": "NOT ENOUGH INFO",
+    "evidence": [
+      [
+        "Lincoln_Motor_Company",
+        "1",
+        "Founded in 1917 by Henry M. Leland , Lincoln has been a subsidiary of Ford since 1922 ."
+      ]
+    ],
+    "id": "5bbbaa9b9ffeb1e9d54db6bbbe22c87c",
+    "verifiable": "NOT VERIFIABLE",
+    "original_id": 134288
+  },
+  {
+    "claim": "Lily Collins won One to Watch.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Lily_Collins",
+        "5",
+        "In 2008 , she was named Newest Red Carpet Correspondent and One to Watch in 2008 ."
+      ]
+    ],
+    "id": "9cd3462bea9d5c4f7bdbc871987b1f7d",
+    "verifiable": "VERIFIABLE",
+    "original_id": 77247
+  },
+  {
+    "claim": "Gimli was featured in a legendarium.",
+    "label": "SUPPORTS",
+    "evidence": [
+      [
+        "Gimli_-LRB-Middle-earth-RRB-",
+        "0",
+        "Gimli is a fictional character from J. R. R. Tolkien 's Middle-earth legendarium , featured in The Lord of the Rings ."
+      ]
+    ],
+    "id": "f28529cfb7b1ee4eaa907fc6b257acaa",
+    "verifiable": "VERIFIABLE",
+    "original_id": 7723
+  }
+]

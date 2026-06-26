@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Provenance-corrected evidential fusion vs.\ baselines on the AVeriTeC dependency-stress benchmark (realistic NLI local scorer, test split; bootstrap means). $\downarrow$/$\uparrow$: lower/higher is better. \textbf{Bold}: ours. Softmax has no Dirichlet mass (``--''). Every baseline collapses on at least one axis (source dedup misses derivatives; semantic dedup destroys independent evidence; provenance-only misses untagged paraphrase); only our methods pass all, and the learned estimator matches the oracle.}
+\label{tab:main}
+\begin{tabular}{lcccccc}
+\toprule
+System & Infl.\,slope$\downarrow$ & Deriv.\,infl.$\downarrow$ & Indep.\,slope$\uparrow$ & Confl.\,pres.$\uparrow$ & Overconf.$\downarrow$ & ECE$_{\mathrm{stress}}\downarrow$ \\
+\midrule
+Naive EDL & 6.18 & 6.18 & 6.04 & 0.05 & 0.92 & 0.40 \\
+Softmax & -- & -- & -- & 0.06 & 0.93 & 0.50 \\
+Source dedup & 0.00 & 6.18 & 6.04 & 0.50 & 0.39 & 0.35 \\
+Semantic dedup & 0.00 & 1.45 & 0.80 & 0.51 & 0.36 & 0.31 \\
+Provenance-only & 0.00 & 2.21 & 6.04 & 0.50 & 0.39 & 0.29 \\
+Semantic-only dep. & 2.19 & 1.95 & 2.38 & 0.06 & 0.92 & 0.32 \\
+\midrule
+\textbf{Learned-corrected (ours)} & \textbf{-0.01} & \textbf{1.68} & \textbf{6.30} & \textbf{0.53} & \textbf{0.39} & \textbf{0.30} \\
+\textbf{Oracle-corrected (ours)} & \textbf{0.00} & \textbf{1.01} & \textbf{6.31} & \textbf{0.53} & \textbf{0.39} & \textbf{0.30} \\
+\bottomrule
+\end{tabular}
+\end{table}

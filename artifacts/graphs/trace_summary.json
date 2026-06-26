@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "prefix_records": 3600,
+    "traces": 900,
+    "regimes": {
+      "inflating": 1200,
+      "healthy": 1200,
+      "conflict": 1200
+    }
+  },
+  "test": {
+    "prefix_records": 3600,
+    "traces": 900,
+    "regimes": {
+      "inflating": 1200,
+      "healthy": 1200,
+      "conflict": 1200
+    }
+  }
+}

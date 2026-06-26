@@ -1,0 +1,28 @@
+# Recreate the GPU env used for this experiment:
+#   conda env create -f environment.yml
+#   conda activate aev
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements.txt
+# Target hardware: NVIDIA RTX PRO 6000 Blackwell (sm_120) -> CUDA 12.8 torch wheels.
+name: aev
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch>=2.7
+      - transformers>=4.44
+      - sentence-transformers>=3.0
+      - datasets>=2.20
+      - scikit-learn>=1.4
+      - scipy>=1.11
+      - numpy>=1.26
+      - pandas>=2.0
+      - pyarrow>=14
+      - matplotlib>=3.8
+      - tabulate>=0.9
+      - accelerate>=0.30
+      - huggingface_hub>=0.24
+      - tqdm

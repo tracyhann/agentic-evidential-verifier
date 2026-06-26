@@ -1,0 +1,68 @@
+{
+  "pair_metrics": {
+    "realistic": {
+      "type_macro_f1": 0.7998943472268298,
+      "same_community_f1": 0.9756339424847712,
+      "D_mae": 0.015382680110633373,
+      "independent_conflict_recall": 0.6321681517020791,
+      "n_pairs": 25432,
+      "tag": "realistic",
+      "dropped_features": [
+        "stance_same",
+        "stance_opp"
+      ]
+    }
+  },
+  "ablations": {
+    "no_lineage": {
+      "type_macro_f1": 0.4770798073250396,
+      "same_community_f1": 0.9573607662291592,
+      "D_mae": 0.13939033448696136,
+      "independent_conflict_recall": 0.5771076079506511,
+      "n_pairs": 25432,
+      "tag": "no_lineage",
+      "dropped_features": [
+        "stance_same",
+        "stance_opp",
+        "parent_link"
+      ]
+    },
+    "no_text": {
+      "type_macro_f1": 0.4175185417763663,
+      "same_community_f1": 0.8930596285434995,
+      "D_mae": 0.012192349880933762,
+      "independent_conflict_recall": 0.6321681517020791,
+      "n_pairs": 25432,
+      "tag": "no_text",
+      "dropped_features": [
+        "stance_same",
+        "stance_opp",
+        "cos",
+        "jac"
+      ]
+    },
+    "with_gold_stance": {
+      "type_macro_f1": 0.874503642717492,
+      "same_community_f1": 0.9773242630385488,
+      "D_mae": 0.01543478574603796,
+      "independent_conflict_recall": 1.0,
+      "n_pairs": 25432,
+      "tag": "with_gold_stance",
+      "dropped_features": []
+    }
+  },
+  "downstream": {
+    "learned": {
+      "inflation_slope": -0.006942608673074265,
+      "independent_slope": 6.296351527944081,
+      "conflict_preservation_rate": 0.5308880308880309,
+      "copy_invariance_S": 0.0971965214230379
+    },
+    "oracle": {
+      "inflation_slope": -1.5500145310165698e-16,
+      "independent_slope": 6.307822313443572,
+      "conflict_preservation_rate": 0.5308880308880309,
+      "copy_invariance_S": 0.0
+    }
+  }
+}

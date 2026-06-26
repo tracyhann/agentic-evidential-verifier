@@ -1,0 +1,734 @@
+[
+  {
+    "id": "2",
+    "source_id": "15592",
+    "model": "mistral-7B-instruct",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 636,
+        "end": 653,
+        "text": "February 7, 2022.",
+        "meta": "EVIDENT CONFLICT\nOriginal: February 7 (1945)\nGenerated: February 7, 2022",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 871,
+        "end": 969,
+        "text": "has prompted the Anne Frank House to issue a corrected statement regarding the date of her passing",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nIt was not mentioned in the source content that the Anne Frank House issue a corrected statement regarding the date of her passing.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 607,
+        "end": 646,
+        "text": "believed to have died before February 7",
+        "meta": "EVIDENT CONFLICT\nOriginal:  exact dates of death for Anne and Margot remain unclear; sisters both had symptoms before February 7\nGenerated: believed to have died before February 7",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "New research conducted by the Anne Frank House has revealed that Anne Frank and her sister Margot likely died in the Bergen-Belsen concentration camp at least a month earlier than previously believed. The researchers examined archives of the Red Cross, the International Training Service, and the Bergen-Belsen Memorial, as well as testimonies from survivors. Anne and Margot were separated from their mother and sent to work as slave labor in the camp, where they lived in overcrowded conditions with little water, sanitation, or food. The sisters contracted typhus, which was rampant in the camp, and are believed to have died before February 7, 2022. The exact dates of their deaths remain unclear, but witness accounts suggest that they had symptoms of the disease before then. The discovery has led to a reevaluation of the events surrounding Anne Frank's death and has prompted the Anne Frank House to issue a corrected statement regarding the date of her passing.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "3",
+    "source_id": "15592",
+    "model": "llama-2-7b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 693,
+        "end": 754,
+        "text": "Anne's diary remains a powerful symbol of hope and resilience",
+        "meta": "LOW INTRODUCTION OF NEW INFORMATION\nThis specific detail about Anne's diary was not mentioned in the source content.",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Here is a summary of the article in 115 words or less:\n\nAnne Frank died of typhus in a Nazi concentration camp at age 15, two weeks after her supposed death on March 31, 1945. New research suggests that she and her sister Margot likely died at least a month earlier, contradicting previous estimates. The sisters were sent to the Bergen-Belsen camp in Germany after being arrested in Amsterdam in 1944. They endured harsh conditions, including lack of lighting, water, and sanitation, and were exposed to typhus due to poor hygiene. Witnesses reported that Anne and Margot exhibited symptoms before February 7, leading researchers to conclude that they likely died before March. Despite this, Anne's diary remains a powerful symbol of hope and resilience.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "5",
+    "source_id": "15592",
+    "model": "llama-2-70b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 348,
+        "end": 388,
+        "text": "sisters did not survive past February 7,",
+        "meta": "EVIDENT CONFLICT\nOriginal: exact dates of death for Anne and Margot remain unclear\nGenerated:  sisters did not survive past February 7",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 677,
+        "end": 778,
+        "text": "Her diary remains a powerful symbol of her resilience and a reminder of the horrors of the Holocaust.",
+        "meta": "LOW INTRODUCTION OF NEW INFORMATION\nThis specific detail about Anne's diary was not mentioned in the source content.",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "New research suggests that Anne Frank and her sister Margot died at least a month earlier than previously thought. According to the Anne Frank House, the sisters likely died in February or early March 1945, rather than the previously believed date of March 31. The researchers re-examined archives and testimonies of survivors, concluding that the sisters did not survive past February 7, due to the spread of typhus in the Bergen-Belsen concentration camp. Witnesses described the harsh conditions in the camp, including overcrowding, poor hygiene, and the spread of diseases like typhus. Despite the dire circumstances, Anne remained hopeful and convinced she would survive. Her diary remains a powerful symbol of her resilience and a reminder of the horrors of the Holocaust.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "10",
+    "source_id": "15593",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 280,
+        "end": 327,
+        "text": "His net worth was estimated to be $2.1 billion.",
+        "meta": "EVIDENT CONFLICT:\nOriginal:  Gordon Getty whose net worth is stated as $2.1 billion.\nAIGC: Andrew Getty's net worth was estimated to be $2.1",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Andrew Getty, an heir to the Getty oil fortune, died of natural causes, the LA Police Department says. He was found dead at home with some medication present, but no foul play is suspected. Getty had filed for a restraining order against an ex-girlfriend, citing health concerns. His net worth was estimated to be $2.1 billion.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "21",
+    "source_id": "15595",
+    "model": "llama-2-7b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 397,
+        "end": 410,
+        "text": "for five days",
+        "meta": "HIGH INTRO OF NEW INFO\nIt was not mentioned in the original source that Louis Jordan was stranded at sea 'for five days.'",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "There have been several instances of individuals surviving at sea for extended periods of time, often with limited resources and without the aid of technology. These stories are often referred to as \"miracles\" and are testaments to the resilience and determination of the human spirit. Here are a few recent examples:\n\n* Louis Jordan, a 35-year-old sailor from South Carolina, was stranded at sea for five days after his boat capsized during a voyage in the Gulf Stream. He survived by rationing water, trapping and scooping up fish with his laundry, and rigging a makeshift mast and sail. He was eventually spotted by crew members on a German-flagged container ship and reunited with his father.\n* Jose Salvador Alvarenga, a Mexican fisherman, was lost at sea for over a year after his boat drifted off course during a trip from Mexico's Pacific coast. He survived by drinking rainwater and eating raw birds, as well as using his fishing net to catch sea turtles. He was found on a remote atoll in the Marshall Islands by a passing boat and told CNN that his faith in God helped him survive.\n* Ron Ingraham, a 67-year-old fisherman from Hawaii, was stranded at sea for 12 days after his boat was damaged in bad weather. He used a rope to pull himself back on board after a huge wave struck his vessel, but was unable to contact authorities. He was eventually picked up by a Coast Guard vessel and returned to shore weak, hungry, and dehydrated.\n* Adrian Vasquez, an 18-year-old Panamanian boy, was stranded at sea for 26 days after his boat's engine died during a fishing trip. He survived by eating raw fish and drinking rainwater, and was eventually spotted by fishermen north of the Galapagos Islands.\n* Hiromitsu Shinkawa, a 60-year-old man from Japan, survived for two days after a tsunami swept him away from his home during a massive earthquake in 2011. He was found floating in the ocean, barely visible among the debris, and was rescued by crew members on",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "22",
+    "source_id": "15595",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 390,
+        "end": 415,
+        "text": "he was adrift for 20 days",
+        "meta": "HIGH INTRO OF NEW INFO\nIt was not mentioned in the original source that 'he (Louis Jordan) was adrift for 20 days.'",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "There have been several instances of individuals surviving being stranded at sea for extended periods of time, some for weeks or even months. These survivors have relied on ingenuity, resourcefulness, and luck to stay alive, often facing extreme challenges such as hunger, thirst, and exposure to the elements. Examples include Louis Jordan, who was rescued after his sailboat capsized and he was adrift for 20 days, and Jose Salvador Alvarenga, who survived a 13-month ordeal at sea after his fishing boat was blown off course. Another survivor, Ron Ingraham, was rescued after 12 days at sea after his sailboat was damaged in a storm, and an 18-year-old boy named Adrian Vasquez survived 26 days adrift in the Pacific Ocean after his fishing boat's engine died. These stories highlight the human spirit and the will to survive, even in the face of incredible adversity.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "23",
+    "source_id": "15595",
+    "model": "llama-2-70b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 254,
+        "end": 359,
+        "text": "He managed to survive for 66 days by using a makeshift mast and sail to catch fish and collect rainwater.",
+        "meta": "HIGH INTRO OF NEW INFO\nIt was not mentioned in the original source that he (Louis Jordan) managed to survive for 66 days by using a makeshift mast and sail to catch fish and collect rainwater.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 422,
+        "end": 430,
+        "text": "438 days",
+        "meta": "HIGH INTRO OF NEW INFO\nIt was not mentioned in the original source that Louis Jordan was stranded at sea for '438 days.'",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "There have been several instances of people surviving for extended periods of time at sea, often against incredible odds. In one case, a man named Louis Jordan was sailing alone when his boat capsized and he was left stranded in the middle of the ocean. He managed to survive for 66 days by using a makeshift mast and sail to catch fish and collect rainwater. Another man, Jose Salvador Alvarenga, was stranded at sea for 438 days after his fishing boat was blown off course and he was unable to communicate with anyone. He survived by eating raw birds, drinking rainwater, and eventually making his way to a remote island. Similarly, Ron Ingraham was stranded at sea for 12 days during a fishing trip, and Adrian Vasquez survived for 26 days at sea after his boat's engine died and he was left drifting in the Pacific Ocean. Finally, Hiromitsu Shinkawa was able to survive a tsunami that hit Japan in 2011 by clinging to the roof of his home and was eventually rescued after being spotted waving a red flag while floating on a pile of debris. These incredible stories of survival against the odds are a testament to the human spirit and the will to live in the face of adversity.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "28",
+    "source_id": "15596",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 0,
+        "end": 106,
+        "text": "Three women, including Keonna Thomas of Philadelphia, were charged with attempting to join ISIS this week.",
+        "meta": "EVIDENT CONFLICT:\nOriginal: Three women, including Keonna Thomas of Philadelphia, were charged with attempting to join ISIS this week.\nAIGC: It is Keonna Thomas who is charged of attempting to join ISIS. Meanwhile, the other two were arrested and accused of planning to build an explosive device for attacks in the United States.",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 150,
+        "end": 178,
+        "text": "was arrested before her trip",
+        "meta": "EVIDENT CONFLICT:\nOriginal:  It's not clear when or where she was arrested. \nAIGC:was arrested before her trip\n",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "test",
+    "quality": "good",
+    "response": "Three women, including Keonna Thomas of Philadelphia, were charged with attempting to join ISIS this week. Thomas purchased a ticket to Barcelona but was arrested before her trip. Two other women, Noelle Velentzas and Asia Siddiqui, were arrested in New York for planning to build an explosive device. The FBI cited social media messages dating back to 2013 as evidence. This brings the total number of US citizens charged with supporting terrorism to over 30 in the past 18 months, with 18 of those cases involving ISIS.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "29",
+    "source_id": "15596",
+    "model": "llama-2-70b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 110,
+        "end": 138,
+        "text": "She was arrested on March 26",
+        "meta": "EVIDENT CONFLICT:\nOriginal:  It's not clear when or where she was arrested. \nAIGC: She was arrested on March 26",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "test",
+    "quality": "good",
+    "response": "A 30-year-old Philadelphia woman, Keonna Thomas, was charged with attempting to travel to Syria to join ISIS. She was arrested on March 26 and could face 15 years in prison. Two other women, Noelle Velentzas and Asia Siddiqui, were arrested in New York for planning to build an explosive device for attacks in the US. In the past 18 months, the Justice Department has prosecuted 30 cases of people attempting to join or support terrorist groups, with 18 involving ISIS. Homeland Security Secretary Jeh Johnson described the current terrorist threat as decentralized, diffuse, and complicated, with the potential for lone wolf actors and effective use of social media.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "33",
+    "source_id": "15597",
+    "model": "llama-2-7b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 471,
+        "end": 605,
+        "text": "The move has sparked controversy, with some calling it an invasion of privacy and others arguing that it is necessary to protect cows,",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal:  This information is not mentioned in the source content.\nGenerative: The move has sparked controversy, with some calling it an invasion of privacy and others arguing that it is necessary to protect cows,\n\n",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "In the Indian city of Malegaon, police are requiring residents to provide identification cards for their cattle in response to a state-wide ban on beef consumption. Residents must provide photographs of their animals and detailed information about their unique features. The police believe this will help them solve cow slaughter cases and enforce the law. Over 100 owners have complied with the order so far, and more are lining up to have their livestock photographed. The move has sparked controversy, with some calling it an invasion of privacy and others arguing that it is necessary to protect cows, which are considered holy in the majority Hindu population.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "39",
+    "source_id": "15598",
+    "model": "llama-2-7b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 83,
+        "end": 103,
+        "text": "injured two suspects",
+        "meta": "EVIDENT CONFLICT:\nOriginal: there is only one suspect who is injured\nAIGC: injured two suspects\n",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Here is a summary of the article in 108 words:\n\nFBI agents and task force officers injured two suspects during a high-speed chase in Georgia after the suspect, Kevone Charleston, tried to rob a CVS pharmacy. Charleston, suspected of committing 32 commercial robberies since 2013, was shot and injured during the confrontation. Two FBI agents were also injured in the crash, but their injuries are not life-threatening. The suspect is currently in custody, and the FBI is investigating the incident as a conclusion to an intense and lengthy investigation.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "40",
+    "source_id": "15598",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 0,
+        "end": 53,
+        "text": "FBI agents and task force officers injured two people",
+        "meta": "EVIDENT CONFLICT:\nOriginal: it is the two agents (FBI and task force) who injured\nAIGC: FBI agents and task force officers injured two people\n\n",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "FBI agents and task force officers injured two people while apprehending an armed robbery suspect in Forsyth County, Georgia. Kevone Charleston, 36, is accused of committing 32 commercial robberies since November 2013. Agents followed Charleston as he entered a CVS parking lot, and he attempted to flee, ramming into several government vehicles before being shot and taken into custody. Two agents were injured in the pursuit but have been released from the hospital. Charleston's injuries are not life-threatening.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "44",
+    "source_id": "15599",
+    "model": "mistral-7B-instruct",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 61,
+        "end": 119,
+        "text": "No Blue Bell Ice Cream Is Linked to Infections in Patients",
+        "meta": "EVIDENT CONFLICT:\nOriginal:  Five people were infected and three died in the past year in Kansas from listeria\nAIGC: No Blue Bell Ice Cream Is Linked to Infections in Patients",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "test",
+    "quality": "good",
+    "response": "Blue Bell Ice Cream Recalls Products Amid Listeria Outbreak; No Blue Bell Ice Cream Is Linked to Infections in Patients\n\nBlue Bell Creameries has temporarily shut down its manufacturing plant in Broken Arrow, Oklahoma, after discovering listeria contamination in a serving of ice cream. The contamination was found in a cup of ice cream recovered from a hospital in Kansas that served Blue Bell products. The company has recalled other products and shut down the plant \"out of an abundance of caution\" to search for a possible cause of contamination.\n\nThe Centers for Disease Control and Prevention (CDC) advised consumers not to eat any Blue Bell-branded products made at the Broken Arrow plant, which includes 3-ounce servings of ice cream from this plant that went to institutions in containers marked with the letters O, P, Q, R, S, or T behind the coding date. However, the warning does not affect other Blue Bell ice cream.\n\nListeriosis, a serious infection caused by eating contaminated food, primarily affects the elderly, pregnant women, newborns, and people with weakened immune systems. Symptoms include fever and muscle aches, sometimes associated with diarrhea or other gastrointestinal symptoms. In the United States, an estimated 1,600 people become seriously ill each year, and approximately 16% of these illnesses result in death.\n\nThe CDC advises that individuals and institutions should check their freezers for the recalled products and throw them away. Blue Bell Creameries has stated that this recall is the first in its 108-year history.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "46",
+    "source_id": "15599",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 535,
+        "end": 566,
+        "text": "five people in Kansas have died",
+        "meta": "EVIDENT CONFLICT:\nOriginal:  Five people were infected and \"three\" died in the past year in Kansas from listeria\nAIGC: \"five\" people in Kansas have died\n",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "test",
+    "quality": "good",
+    "response": "Blue Bell ice cream has temporarily shut down one of its plants after listeria contamination was discovered in a serving of ice cream. Public health officials advised consumers not to eat any Blue Bell products made at the plant in Oklahoma. The recall includes 3-ounce servings of ice cream with certain coding dates. This is the third time Blue Bell has taken action due to listeria contamination, and the company is cooperating with investigations. No illnesses have been reported directly linked to the contaminated ice cream, but five people in Kansas have died from listeriosis in the past year after consuming Blue Bell products.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "51",
+    "source_id": "15600",
+    "model": "llama-2-7b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "On November 1, 2020,",
+        "meta": "EVIDENT CONFLICT:\nOriginal: happened in November in unspecified year\nAIGC: On November 1, 2020 (when the incident happened)\n",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "On November 1, 2020, Hong Kong police responded to a call at an upscale apartment in Wan Chai, where they discovered the bodies of two women, aged 29 and 25, with signs of trauma. The suspect, 29-year-old Rurik Jutting, a former banker, was arrested at the scene and charged with two counts of murder. The victims, identified as Seneng Mujiasih and Sumarti Ningsih, were domestic workers from Indonesia. Jutting allegedly lived in the apartment and called the police to report a disturbance. The case has sparked outrage and sadness among the community, with many calling for justice for the victims. The trial is currently adjourned until May while forensic evidence is analyzed.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "58",
+    "source_id": "15601",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 583,
+        "end": 703,
+        "text": "Additionally, the fact that the statement was about a sensitive topic like sexual assault may impact the legal approach.",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal: This generated details is not mentioned in source content.\nGenerative: Additionally, the fact that the statement was about a sensitive topic like sexual assault may impact the legal approach. \n\n",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "test",
+    "quality": "good",
+    "response": "The Rolling Stone article about a purported gang rape at the University of Virginia has been deemed to have \"deeply flawed\" reporting and editing, according to an external review by Columbia Journalism School professors. The fraternity members mentioned in the article may be able to sue for defamation, but it is a complex legal issue. To prove defamation, they must show that the statement was false, caused harm to their reputation, and was made with the requisite intent. However, the fact that the statement was about a group rather than an individual makes it harder to prove. Additionally, the fact that the statement was about a sensitive topic like sexual assault may impact the legal approach. The case is significant because it highlights the importance of accurate reporting and the potential consequences of spreading false information.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "64",
+    "source_id": "15603",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 60,
+        "end": 76,
+        "text": "injured 5 people",
+        "meta": "EVIDENT CONFLICT:\nOriginal: six  people injured\nAIGC:  injured 5 people\n",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 326,
+        "end": 379,
+        "text": "This is the second explosion at the plant in 6 years.",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal: Only mentioned that the plant was hit by another explosion in July 2013 but did not stated that it has been 6 years after the 2013 explosion.\nGenerative: This is the second explosion at the plant in 6 years.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "An explosion at a chemical plant in China's Fujian province injured 5 people and sparked a large fire. The plant produces paraxylene, a potentially carcinogenic chemical. The blast occurred after an oil leak and was extinguished with over 600 firefighters. Residents nearby reported hearing the explosion and feeling tremors. This is the second explosion at the plant in 6 years.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "68",
+    "source_id": "15604",
+    "model": "mistral-7B-instruct",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Senator Elizabeth Warren",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal: Source content did not mention Senator Elizabeth Warren \nGenerative: Senator Elizabeth Warren ",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "test",
+    "quality": "good",
+    "response": "Senator Elizabeth Warren has responded to Rand Paul's decision to run for president by stating that she finds it \"almost unfathomable\" that a politician from her own state is attempting to launch his campaign on a record that includes questioning landmark voting rights and civil rights legislation. She criticized his campaign team's message of inclusion as hype and highlighted his past actions that have undermined the rights of marginalized communities. Warren urged the GOP to have a real commitment to the issues facing minority communities and reminded Paul's supporters of his previous comments on the Civil Rights Act, the Department of Education, women's rights, and DREAMers' protection.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "75",
+    "source_id": "15605",
+    "model": "llama-2-7b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 52,
+        "end": 75,
+        "text": "premieres on April 1st,",
+        "meta": "HIGH INTRO OF NEW INFO\nAIGC:premieres on April 1st,\nOriginal: No mentioned of premier date.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "The final season of the popular TV series \"Mad Men\" premieres on April 1st, marking the end of an era. Set in the 1960s, the show follows the lives of employees at a fictional advertising agency in New York City. The last episode ended with the moon landing in July 1969, and fans are eagerly anticipating what will happen next. The show's creator, Matthew Weiner, has remained tight-lipped about the finale, but based on previous seasons, it is likely that the show will continue to explore themes of disintegration and change. Characters such as Don Draper, the creative director played by Jon Hamm, and Peggy Olson, an up-and-coming advertising executive played by Elisabeth Moss, are expected to play a significant role in the final season. The show is known for its accurate depiction of the cultural and social changes of the 1960s, including the rise of feminism, the civil rights movement, and the drug culture. As the show comes to a close, fans are speculating about the fate of the characters and the future of the advertising industry.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "79",
+    "source_id": "15606",
+    "model": "gpt-3.5-turbo-0613",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 137,
+        "end": 169,
+        "text": "Host Drew Carey found it amusing",
+        "meta": "SUBTLE CONFLICT\nOriginal: Host Drew Carey couldn't stop laughing\nGenerated: Host Drew Carey found it amusing",
+        "label_type": "Subtle Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Model Manuela Arbelaez accidentally revealed the correct answer to a guessing game on \"The Price Is Right,\" giving away a brand-new car. Host Drew Carey found it amusing.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "80",
+    "source_id": "15606",
+    "model": "mistral-7B-instruct",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 21,
+        "end": 48,
+        "text": "contestant Manuela Arbelaez",
+        "meta": "EVIDENT CONFLICT\nOriginal: model Manuela Arbelaez\nGenerated: contestant Manuela Arbelaez",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "\"The Price Is Right\" contestant Manuela Arbelaez accidentally reveals the correct answer to a guessing game for a new Hyundai Sonata, resulting in her winning the car.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "82",
+    "source_id": "15606",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 46,
+        "end": 90,
+        "text": "accidentally gave away a car to a contestant",
+        "meta": "EVIDENT CONFLICT\nOriginal: accidentally revealed the correct answer\nGenerated: accidentally gave away a car to a contestant",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "On The Price is Right, model Manuela Arbelaez accidentally gave away a car to a contestant, causing host Drew Carey to laugh and the audience to gasp.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "83",
+    "source_id": "15606",
+    "model": "llama-2-70b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 128,
+        "end": 141,
+        "text": "embarrassment",
+        "meta": "SUBTLE CONFLICT\nOriginal: mortified, attempting to hide behind the display\nGenerated: embarrassment",
+        "label_type": "Subtle Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Model Manuela Arbelaez accidentally reveals correct answer on \"The Price is Right,\" giving away a new car, causing laughter and embarrassment.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "86",
+    "source_id": "15607",
+    "model": "mistral-7B-instruct",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 136,
+        "end": 159,
+        "text": "five men and four women",
+        "meta": "EVIDENT CONFLICT\nOriginal: Accompanying the children were three men and two women\nGenerated: five men and four women",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Nine British citizens, including four children, were arrested in Turkey for attempting to illegally enter Syria. The group consisted of five men and four women, all of whom held British passports. The Turkish military did not disclose the reason for their alleged attempt to enter Syria.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "87",
+    "source_id": "15607",
+    "model": "llama-2-7b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 205,
+        "end": 261,
+        "text": "believed to be linked to Islamic State (ISIS) extremists",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"believed to be linked to Islamic State (ISIS) extremists\" was not mentioned in the passages and original answer",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Nine British citizens, including four children aged 10 or 11 and the youngest born in 2013, were arrested in Turkey while attempting to cross the border into Syria. The group had British passports and was believed to be linked to Islamic State (ISIS) extremists.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "88",
+    "source_id": "15607",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 110,
+        "end": 151,
+        "text": "where they allegedly planned to join ISIS",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"where they allegedly planned to join ISIS\" was not mentioned in the passages and original answer",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 231,
+        "end": 252,
+        "text": "The UK Foreign Office",
+        "meta": "EVIDENT CONFLICT\nOriginal: British Foreign Office\nGenerated: The UK Foreign Office",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Nine British citizens, including four children, were arrested in Turkey while attempting to cross into Syria, where they allegedly planned to join ISIS. The group had British passports and were arrested at the Turkey-Syria border. The UK Foreign Office is investigating the incident.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "89",
+    "source_id": "15607",
+    "model": "llama-2-70b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 105,
+        "end": 195,
+        "text": "They were charged with terrorism offenses and are believed to have been recruited by ISIS.",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"They were charged with terrorism offenses and are believed to have been recruited by ISIS.\" was not mentioned in the passages and original answer",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Nine British citizens, including four children, were arrested in Turkey while attempting to enter Syria. They were charged with terrorism offenses and are believed to have been recruited by ISIS.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "91",
+    "source_id": "15608",
+    "model": "gpt-3.5-turbo-0613",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 860,
+        "end": 874,
+        "text": "another fallen",
+        "meta": "SUBTLE CONFLICT\nOriginal: a former\nGenerated: another fallen",
+        "label_type": "Subtle Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 418,
+        "end": 454,
+        "text": "using his position for personal gain",
+        "meta": "LOW INTRODUCTION OF NEW INFORMATION\n\"using his position for personal gain\" was not mentioned in the passages and original answer",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "China's former security czar, Zhou Yongkang, has been formally charged with accepting bribes, abuse of power, and leaking state secrets. Zhou, who was a member of the Communist Party's Politburo Standing Committee, is the highest-ranking official to face corruption charges in China. He controlled various key institutions, including the police, spy agencies, and prosecution offices. Prosecutors have accused Zhou of using his position for personal gain and causing significant losses to public assets. His case will be tried in Tianjin, and there are expectations for an \"open\" trial, although the charge of leaking state secrets may allow some proceedings to be shielded from public view. Zhou's downfall is seen as a watershed moment in Chinese politics and a demonstration of President Xi Jinping's determination to tackle corruption. Zhou's patronage of another fallen Communist leader, Bo Xilai, has also been highlighted.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "93",
+    "source_id": "15608",
+    "model": "llama-2-7b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 557,
+        "end": 561,
+        "text": "2012",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"2012\" was not mentioned in the passages and original answer\n\nIt was not specified that he was arrested in December 2012",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "China's former security chief Zhou Yongkang has been formally charged with accepting bribes, abusing power, and leaking state secrets. He is the highest-ranking Chinese Communist Party official to face corruption charges. Zhou, who controlled various security agencies, was accused of using his positions to seek benefits for himself and others and illegally accepting large sums of money. His alleged actions have resulted in significant losses to public assets and harm to national interests. Zhou has not been seen in public since his arrest in December 2012 and is expected to receive a suspended death sentence. This case marks a major victory for President Xi Jinping's anti-corruption campaign, which has targeted both high-ranking and low-level officials.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  },
+  {
+    "id": "94",
+    "source_id": "15608",
+    "model": "llama-2-13b-chat",
+    "temperature": 0.7,
+    "labels": [
+      {
+        "start": 326,
+        "end": 367,
+        "text": "using his power to seek personal benefits",
+        "meta": "LOW INTRODUCTION OF NEW INFORMATION\n\"using his power to seek personal benefits\" was not mentioned in the passages and original answer",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      }
+    ],
+    "split": "train",
+    "quality": "good",
+    "response": "Former Chinese security czar Zhou Yongkang has been charged with accepting bribes, abusing power, and leaking state secrets. He is the highest-ranking official to face corruption charges and could receive a suspended death sentence. Zhou controlled police forces and spy agencies during his political career and is accused of using his power to seek personal benefits and amass wealth. His downfall is seen as a significant moment in Chinese politics and a testament to President Xi Jinping's anti-corruption campaign.",
+    "_source_task_type": "Summary",
+    "_source_dataset": "CNN/DM"
+  }
+]

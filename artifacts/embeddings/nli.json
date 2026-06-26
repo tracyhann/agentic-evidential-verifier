@@ -1,0 +1,4 @@
+{
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "n_pairs": 73053
+}

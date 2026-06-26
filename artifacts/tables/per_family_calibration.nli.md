@@ -1,0 +1,20 @@
+| family                   | system           |    ECE |   Brier |    NLL |
+|:-------------------------|:-----------------|-------:|--------:|-------:|
+| clean_single             | naive_edl        | 0.3058 |  0.8584 | 1.5514 |
+| clean_single             | oracle_corrected | 0.2999 |  0.8565 | 1.546  |
+| duplicate_x2             | naive_edl        | 0.3709 |  0.9064 | 1.6406 |
+| duplicate_x2             | oracle_corrected | 0.2999 |  0.8565 | 1.546  |
+| duplicate_x5             | naive_edl        | 0.4509 |  0.9998 | 1.8495 |
+| duplicate_x5             | oracle_corrected | 0.2999 |  0.8565 | 1.546  |
+| duplicate_x10            | naive_edl        | 0.4993 |  1.0701 | 2.0644 |
+| duplicate_x10            | oracle_corrected | 0.2999 |  0.8565 | 1.546  |
+| paraphrase_duplicate     | naive_edl        | 0.3521 |  0.899  | 1.6211 |
+| paraphrase_duplicate     | oracle_corrected | 0.2764 |  0.8518 | 1.5309 |
+| memory_summary           | naive_edl        | 0.3801 |  0.9123 | 1.6404 |
+| memory_summary           | oracle_corrected | 0.2928 |  0.8584 | 1.5405 |
+| intermediate_claim_reuse | naive_edl        | 0.3673 |  0.9072 | 1.6322 |
+| intermediate_claim_reuse | oracle_corrected | 0.2929 |  0.8555 | 1.5352 |
+| untagged_paraphrase      | naive_edl        | 0.3521 |  0.899  | 1.6211 |
+| untagged_paraphrase      | oracle_corrected | 0.2764 |  0.8518 | 1.5309 |
+| same_source_chunks       | naive_edl        | 0.4585 |  1.0122 | 1.7889 |
+| same_source_chunks       | oracle_corrected | 0.3819 |  0.93   | 1.6381 |

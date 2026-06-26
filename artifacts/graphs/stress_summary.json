@@ -1,0 +1,72 @@
+{
+  "splits": {
+    "train": 48260,
+    "dev": 10830,
+    "test": 9842
+  },
+  "families": {
+    "train": {
+      "clean_single": 2540,
+      "duplicate_x2": 2540,
+      "duplicate_x5": 2540,
+      "duplicate_x10": 2540,
+      "same_source_chunks": 2540,
+      "paraphrase_duplicate": 2540,
+      "memory_summary": 2540,
+      "intermediate_claim_reuse": 2540,
+      "untagged_paraphrase": 2540,
+      "missing_key_evidence": 2540,
+      "independent_support": 2540,
+      "independent_support_x2": 2540,
+      "independent_support_x5": 2540,
+      "independent_support_x10": 2540,
+      "independent_refute": 2540,
+      "dsr_k1": 2540,
+      "dsr_k2": 2540,
+      "dsr_k4": 2540,
+      "duplicate_support_plus_rare_refute": 2540
+    },
+    "dev": {
+      "clean_single": 570,
+      "duplicate_x2": 570,
+      "duplicate_x5": 570,
+      "duplicate_x10": 570,
+      "same_source_chunks": 570,
+      "paraphrase_duplicate": 570,
+      "memory_summary": 570,
+      "intermediate_claim_reuse": 570,
+      "untagged_paraphrase": 570,
+      "missing_key_evidence": 570,
+      "independent_support": 570,
+      "independent_support_x2": 570,
+      "independent_support_x5": 570,
+      "independent_support_x10": 570,
+      "independent_refute": 570,
+      "dsr_k1": 570,
+      "dsr_k2": 570,
+      "dsr_k4": 570,
+      "duplicate_support_plus_rare_refute": 570
+    },
+    "test": {
+      "clean_single": 518,
+      "duplicate_x2": 518,
+      "duplicate_x5": 518,
+      "duplicate_x10": 518,
+      "same_source_chunks": 518,
+      "paraphrase_duplicate": 518,
+      "memory_summary": 518,
+      "intermediate_claim_reuse": 518,
+      "untagged_paraphrase": 518,
+      "missing_key_evidence": 518,
+      "independent_support": 518,
+      "independent_support_x2": 518,
+      "independent_support_x5": 518,
+      "independent_support_x10": 518,
+      "independent_refute": 518,
+      "dsr_k1": 518,
+      "dsr_k2": 518,
+      "dsr_k4": 518,
+      "duplicate_support_plus_rare_refute": 518
+    }
+  }
+}

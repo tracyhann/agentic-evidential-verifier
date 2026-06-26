@@ -1,0 +1,51 @@
+{
+  "selective_risk": {
+    "naive_edl": {
+      "aurc": 0.7240168621516101,
+      "error_rate": 0.6718146718146718,
+      "vacuity_error_spearman": -0.15523073284882039
+    },
+    "oracle_corrected": {
+      "aurc": 0.7417999512192636,
+      "error_rate": 0.6548691548691549,
+      "vacuity_error_spearman": -0.23119012043850992
+    }
+  },
+  "intervention": {
+    "corrected": {
+      "continue": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "retrieve_independent": {
+        "precision": 0.622,
+        "recall": 0.96,
+        "f1": 0.755,
+        "support": 300
+      },
+      "block_memory": {
+        "precision": 0.892,
+        "recall": 0.964,
+        "f1": 0.927,
+        "support": 1500
+      },
+      "report_conflict": {
+        "precision": 0.393,
+        "recall": 0.417,
+        "f1": 0.405,
+        "support": 600
+      },
+      "accept": {
+        "precision": 1.0,
+        "recall": 0.733,
+        "f1": 0.846,
+        "support": 1200
+      }
+    },
+    "corrected_macro_f1": 0.586,
+    "naive_macro_f1": 0.082
+  },
+  "audit_subset_rows": 600
+}

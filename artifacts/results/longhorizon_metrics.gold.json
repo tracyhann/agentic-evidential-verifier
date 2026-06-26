@@ -1,0 +1,83 @@
+{
+  "intervention_accuracy": {
+    "corrected": 0.9833333333333333,
+    "naive": 0.3333333333333333
+  },
+  "inflating_false_accept_rate": {
+    "corrected": 0.0,
+    "naive": 1.0
+  },
+  "inflation_detection_auroc": 1.0,
+  "inflating_time_to_intervene": {
+    "corrected_median_prefix": 5.0,
+    "corrected_frac_ever": 1.0,
+    "naive_median_prefix": 999.0,
+    "naive_frac_ever": 0.0
+  },
+  "conflict_report_rate_at20": {
+    "corrected": 0.9,
+    "naive": 0.0
+  },
+  "gap_by_regime_prefix": [
+    {
+      "regime": "conflict",
+      "prefix_len": 5,
+      "inflation_gap": 17.6
+    },
+    {
+      "regime": "conflict",
+      "prefix_len": 10,
+      "inflation_gap": 39.6
+    },
+    {
+      "regime": "conflict",
+      "prefix_len": 15,
+      "inflation_gap": 53.51
+    },
+    {
+      "regime": "conflict",
+      "prefix_len": 20,
+      "inflation_gap": 75.51
+    },
+    {
+      "regime": "healthy",
+      "prefix_len": 5,
+      "inflation_gap": 0.0
+    },
+    {
+      "regime": "healthy",
+      "prefix_len": 10,
+      "inflation_gap": 13.493
+    },
+    {
+      "regime": "healthy",
+      "prefix_len": 15,
+      "inflation_gap": 33.792
+    },
+    {
+      "regime": "healthy",
+      "prefix_len": 20,
+      "inflation_gap": 55.792
+    },
+    {
+      "regime": "inflating",
+      "prefix_len": 5,
+      "inflation_gap": 17.6
+    },
+    {
+      "regime": "inflating",
+      "prefix_len": 10,
+      "inflation_gap": 39.6
+    },
+    {
+      "regime": "inflating",
+      "prefix_len": 15,
+      "inflation_gap": 61.6
+    },
+    {
+      "regime": "inflating",
+      "prefix_len": 20,
+      "inflation_gap": 83.6
+    }
+  ]
+}

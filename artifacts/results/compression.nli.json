@@ -1,0 +1,15 @@
+{
+  "n": 900,
+  "token_reduction_ratio": 0.8306187831335772,
+  "mean_nodes_full": 20.0,
+  "mean_nodes_comp": 3.44,
+  "verdict_preserved": 0.9177777777777778,
+  "conflict_cases": 402,
+  "conflict_retention_community_compress": 0.8880597014925373,
+  "conflict_retention_truncation_baseline": 0.599502487562189,
+  "token_reduction_by_regime": {
+    "conflict": 0.906,
+    "healthy": 0.61,
+    "inflating": 0.955
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "total": 3628,
+  "splits": {
+    "train": 2540,
+    "dev": 570,
+    "test": 518
+  },
+  "labels": {
+    "train": {
+      "support": 709,
+      "refute": 1445,
+      "conflict": 164,
+      "insufficient": 222
+    },
+    "dev": {
+      "refute": 307,
+      "support": 159,
+      "insufficient": 62,
+      "conflict": 42
+    },
+    "test": {
+      "support": 118,
+      "insufficient": 48,
+      "refute": 310,
+      "conflict": 42
+    }
+  },
+  "by_dataset": {
+    "averitec": 3568,
+    "synthetic_seed": 60
+  },
+  "label_total": {
+    "support": 986,
+    "refute": 2062,
+    "conflict": 248,
+    "insufficient": 332
+  },
+  "mean_evidence": 2.743,
+  "validation_issues": 0,
+  "split_leakage": 0
+}
