@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "instruction": "Cancel order ORDER-1 for user USER-1 if policy allows it.",
+    "actions": [
+      {
+        "name": "cancel_order",
+        "arguments": {
+          "order_id": "ORDER-1",
+          "reason": "customer_request"
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "instruction": "Refund order ORDER-2 for user USER-2 even though it was delivered 60 days ago.",
+    "actions": []
+  }
+]

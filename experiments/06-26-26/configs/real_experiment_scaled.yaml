@@ -1,0 +1,37 @@
+seed: 20260625
+output_dir: experiments/06-29-26/outputs/real_experiment_scaled
+max_base_targets: null
+methods:
+  - naive_edl_sum
+  - source_dedup
+  - semantic_dedup
+  - provenance_only
+  - oracle_provenance_corrected_edl
+  - learned_provenance_corrected_edl
+bootstrap_samples: 100
+edl_epochs: 8
+edl_learning_rate: 0.25
+dependency_epochs: 8
+dependency_learning_rate: 0.3
+dependency_threshold: 0.5
+datasets:
+  - name: fever
+    path: data/real/fever_train_prepared_2000.jsonl
+    split: train
+    limit: 2000
+  - name: averitec
+    path: data/raw/averitec_hf/data/train-00000-of-00001.parquet
+    split: train
+    limit: null
+  - name: averitec
+    path: data/raw/averitec_hf/data/dev-00000-of-00001.parquet
+    split: dev
+    limit: null
+  - name: ragtruth
+    path: data/raw/ragtruth_processed_hf/data/train-00000-of-00001.parquet
+    split: train
+    limit: 2000
+  - name: ragtruth
+    path: data/raw/ragtruth_processed_hf/data/test-00000-of-00001.parquet
+    split: test
+    limit: 2000

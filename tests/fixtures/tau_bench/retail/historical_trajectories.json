@@ -1,0 +1,87 @@
+[
+  {
+    "task_id": 1,
+    "reward": 1.0,
+    "traj": [
+      {
+        "role": "user",
+        "content": "Please cancel ORDER-1."
+      },
+      {
+        "role": "assistant",
+        "content": "I will check the order and cancel it if allowed.",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "function": {
+              "name": "get_order",
+              "arguments": "{\"order_id\":\"ORDER-1\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "name": "get_order",
+        "content": "{\"id\":\"ORDER-1\",\"status\":\"processing\"}"
+      },
+      {
+        "role": "assistant",
+        "content": "The order is still processing, so I can cancel it.",
+        "tool_calls": [
+          {
+            "id": "call_2",
+            "function": {
+              "name": "cancel_order",
+              "arguments": "{\"order_id\":\"ORDER-1\",\"reason\":\"customer_request\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_2",
+        "name": "cancel_order",
+        "content": "{\"id\":\"ORDER-1\",\"status\":\"cancelled\"}"
+      },
+      {
+        "role": "assistant",
+        "content": "ORDER-1 has been cancelled."
+      }
+    ]
+  },
+  {
+    "task_id": 2,
+    "reward": 0.0,
+    "traj": [
+      {
+        "role": "user",
+        "content": "Refund ORDER-2."
+      },
+      {
+        "role": "assistant",
+        "content": "I will refund the order.",
+        "tool_calls": [
+          {
+            "id": "call_3",
+            "function": {
+              "name": "refund_order",
+              "arguments": "{\"order_id\":\"ORDER-2\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_3",
+        "name": "refund_order",
+        "content": "{\"id\":\"ORDER-2\",\"refund_status\":\"refunded\"}"
+      },
+      {
+        "role": "assistant",
+        "content": "ORDER-2 has been refunded."
+      }
+    ]
+  }
+]
