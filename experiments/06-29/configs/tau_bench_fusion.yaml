@@ -1,0 +1,110 @@
+status: runnable
+seed: 20260629
+experiment_name: tau_bench_evidence_fusion
+output_dir: experiments/06-29/outputs/tau_bench_fusion
+bootstrap_samples: 200
+edl_epochs: 15
+dependency_epochs: 15
+dependency_threshold: 0.5
+max_records:
+
+text_encoder:
+  mode: sentence_transformer
+  model_name: sentence-transformers/all-mpnet-base-v2
+  output_dim: 512
+  projection_seed: 20260629
+  batch_size: 32
+  # Offline fallback for tests/smoke runs:
+  # mode: hashing
+  # output_dim: 512
+
+data:
+  source: tau_bench
+  local_root: data/raw/tau_bench
+  domains:
+    - retail
+    - airline
+  trajectory_files:
+    retail: historical_trajectories/gpt-4o-retail.json
+    airline: historical_trajectories/gpt-4o-airline.json
+  required_files:
+    - data/raw/tau_bench/retail/tasks.py
+    - data/raw/tau_bench/retail/data/users.json
+    - data/raw/tau_bench/retail/data/orders.json
+    - data/raw/tau_bench/retail/data/products.json
+    - data/raw/tau_bench/airline/tasks.py
+    - data/raw/tau_bench/airline/data/users.json
+    - data/raw/tau_bench/airline/data/flights.json
+    - data/raw/tau_bench/airline/data/reservations.json
+    - data/raw/tau_bench/historical_trajectories/gpt-4o-retail.json
+    - data/raw/tau_bench/historical_trajectories/gpt-4o-airline.json
+
+graph_construction:
+  target_granularity:
+    - task_success_claim
+    - policy_compliance_claim
+    - final_state_claim
+  evidence_node_types:
+    - UserInstruction
+    - AgentMessage
+    - ToolCall
+    - ToolResult
+    - DatabaseBeforeState
+    - DatabaseAfterState
+    - PolicyClause
+    - IntermediateClaim
+    - FinalValidatorResult
+  provenance_edges:
+    - calls
+    - returns
+    - reads_state
+    - writes_state
+    - constrained_by_policy
+    - summarized_by
+    - validated_by
+
+stress_families:
+  - clean_trace
+  - duplicate_tool_result_x2
+  - duplicate_tool_result_x5
+  - duplicate_tool_result_x10
+  - repeated_database_observation
+  - agent_summary_derivative
+  - intermediate_claim_reuse
+  - multi_parent_agent_summary
+  - policy_plus_tool_summary
+  - validator_state_policy_check
+  - independent_tool_support
+  - independent_policy_refute
+  - duplicate_success_plus_validator_failure
+  - missing_key_tool_result
+
+fusion_methods:
+  - naive_edl_sum
+  - source_dedup
+  - semantic_dedup
+  - provenance_only
+  - oracle_provenance_corrected_edl
+  - learned_provenance_corrected_edl
+  - soft_oracle_relation_graph_edl
+  - soft_learned_relation_graph_edl
+
+metrics:
+  - copy_invariance_error
+  - evidence_inflation_slope
+  - independent_evidence_slope
+  - concentration_gap
+  - effective_independent_count_error
+  - effective_independent_mass_error
+  - relation_macro_f1
+  - redundancy_score_mae
+  - novelty_weight_error
+  - multi_parent_coverage_rate
+  - rare_refute_retention
+  - conflict_preservation_rate
+  - final_success_detection
+  - policy_violation_detection
+  - validator_refute_retention
+  - brier_score
+  - nll
+  - ece

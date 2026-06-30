@@ -1,0 +1,10 @@
+seed: 20260625
+base_targets: 300
+output_dir: experiments/06-29-26/outputs/initial_minimal
+methods:
+  - naive_edl_sum
+  - source_dedup
+  - semantic_dedup
+  - provenance_only
+  - oracle_provenance_corrected_edl
+bootstrap_samples: 200

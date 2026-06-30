@@ -2,3 +2,10 @@ surveys/papers/
 surveys/reports/
 
 .DS_Store
+outputs/
+experiments/*/outputs/
+data/raw/
+data/real/
+.pytest_cache/
+__pycache__/
+*.py[cod]

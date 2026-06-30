@@ -1,0 +1,33 @@
+seed: 20260625
+output_dir: experiments/06-29-26/outputs/real_experiment
+max_base_targets: null
+methods:
+  - naive_edl_sum
+  - source_dedup
+  - semantic_dedup
+  - provenance_only
+  - oracle_provenance_corrected_edl
+  - learned_provenance_corrected_edl
+bootstrap_samples: 200
+edl_epochs: 15
+edl_learning_rate: 0.25
+dependency_epochs: 15
+dependency_learning_rate: 0.3
+dependency_threshold: 0.5
+datasets:
+  - name: averitec
+    path: data/raw/averitec_hf/data/train-00000-of-00001.parquet
+    split: train
+    limit: 30
+  - name: averitec
+    path: data/raw/averitec_hf/data/dev-00000-of-00001.parquet
+    split: dev
+    limit: 10
+  - name: ragtruth
+    path: data/raw/ragtruth_processed_hf/data/train-00000-of-00001.parquet
+    split: train
+    limit: 30
+  - name: ragtruth
+    path: data/raw/ragtruth_processed_hf/data/test-00000-of-00001.parquet
+    split: test
+    limit: 10

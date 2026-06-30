@@ -1,0 +1,2 @@
+{"claim": "Water freezes at 0 degrees Celsius.", "evidence_text": "At standard pressure, water freezes at 0 degrees Celsius.", "id": 1, "label": "SUPPORTS"}
+{"claim": "The Pacific Ocean is smaller than Lake Tahoe.", "evidence_text": "The Pacific Ocean is Earth's largest ocean.", "id": 2, "label": "REFUTES"}

@@ -1,0 +1,153 @@
+{
+  "example_id": "tau_retail_exchange_example",
+  "target": {
+    "target_id": "tau_retail_exchange_example",
+    "target_type": "task_success_claim",
+    "content": "The agent correctly completed the user's retail exchange request while obeying policy.",
+    "gold_label": "support"
+  },
+  "evidence_nodes": [
+    {
+      "node_id": "user_request_0",
+      "node_type": "UserInstruction",
+      "content": "The user asks to exchange delivered order items for allowed replacement items.",
+      "source_id": "tau_retail_task",
+      "document_id": "task",
+      "chunk_id": "turn_0",
+      "stance_label": "supports",
+      "generation_tag": "tau_user_goal",
+      "metadata": {
+        "domain": "retail"
+      }
+    },
+    {
+      "node_id": "policy_exchange_0",
+      "node_type": "PolicyClause",
+      "content": "Retail policy permits delivered item exchange when the order and replacement items satisfy the exchange constraints.",
+      "source_id": "tau_retail_policy",
+      "document_id": "retail_policy",
+      "chunk_id": "exchange_policy",
+      "stance_label": "supports",
+      "generation_tag": "tau_policy",
+      "metadata": {
+        "domain": "retail"
+      }
+    },
+    {
+      "node_id": "order_lookup_result_0",
+      "node_type": "ToolResult",
+      "content": "Order lookup returns a delivered order for the requesting user.",
+      "source_id": "tau_retail_api",
+      "document_id": "orders",
+      "chunk_id": "tool_result_0",
+      "stance_label": "supports",
+      "generation_tag": "tau_tool_result",
+      "metadata": {
+        "tool_name": "get_order_details",
+        "entity_type": "order",
+        "entity_id": "order_0"
+      }
+    },
+    {
+      "node_id": "agent_summary_0",
+      "node_type": "IntermediateClaim",
+      "content": "The order is delivered and eligible for exchange.",
+      "source_id": "agent_trace",
+      "document_id": "conversation",
+      "chunk_id": "turn_3",
+      "stance_label": "supports",
+      "generation_tag": "tau_agent_summary",
+      "metadata": {
+        "parent_node_id": "order_lookup_result_0",
+        "dependency_type": "derived_summary"
+      }
+    },
+    {
+      "node_id": "exchange_tool_call_0",
+      "node_type": "ToolCall",
+      "content": "exchange_delivered_order_items(order_id, item_ids, new_item_ids, payment_method_id)",
+      "source_id": "agent_trace",
+      "document_id": "conversation",
+      "chunk_id": "turn_4",
+      "stance_label": "supports",
+      "generation_tag": "tau_tool_call",
+      "metadata": {
+        "tool_name": "exchange_delivered_order_items"
+      }
+    },
+    {
+      "node_id": "final_validator_0",
+      "node_type": "FinalValidatorResult",
+      "content": "The final database state matches the annotated goal state.",
+      "source_id": "tau_evaluator",
+      "document_id": "final_state",
+      "chunk_id": "validator",
+      "stance_label": "supports",
+      "generation_tag": "tau_validator",
+      "metadata": {
+        "validator_passed": true
+      }
+    }
+  ],
+  "candidate_support_edges": [
+    {
+      "source": "user_request_0",
+      "target": "tau_retail_exchange_example",
+      "edge_type": "supports"
+    },
+    {
+      "source": "policy_exchange_0",
+      "target": "tau_retail_exchange_example",
+      "edge_type": "supports"
+    },
+    {
+      "source": "order_lookup_result_0",
+      "target": "tau_retail_exchange_example",
+      "edge_type": "supports"
+    },
+    {
+      "source": "agent_summary_0",
+      "target": "tau_retail_exchange_example",
+      "edge_type": "supports"
+    },
+    {
+      "source": "exchange_tool_call_0",
+      "target": "tau_retail_exchange_example",
+      "edge_type": "supports"
+    },
+    {
+      "source": "final_validator_0",
+      "target": "tau_retail_exchange_example",
+      "edge_type": "supports"
+    }
+  ],
+  "provenance_edges": [
+    {
+      "source": "order_lookup_result_0",
+      "target": "agent_summary_0",
+      "edge_type": "derived_summary"
+    },
+    {
+      "source": "policy_exchange_0",
+      "target": "exchange_tool_call_0",
+      "edge_type": "constrained_by_policy"
+    },
+    {
+      "source": "exchange_tool_call_0",
+      "target": "final_validator_0",
+      "edge_type": "validated_by"
+    }
+  ],
+  "labels": {
+    "gold_label": "support",
+    "source_dataset": "tau_bench",
+    "split": "proposal"
+  },
+  "metadata": {
+    "source_dataset": "tau_bench",
+    "domain": "retail",
+    "real_data": false,
+    "note": "Representative proposed graph shape. Not generated from local Tau-Bench files yet."
+  }
+}
+
