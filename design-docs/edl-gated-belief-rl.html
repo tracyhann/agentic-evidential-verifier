@@ -1,0 +1,226 @@
+<title>EDL-Gated Belief State for Long-Horizon Agent RL</title>
+<style>
+  :root {
+    --paper: #fafbfc; --ink: #1c2530; --muted: #5b6a7a; --line: #d4dbe3;
+    --card: #ffffff; --gate: #3b6fd4; --gate-bg: #eef3fc; --amber: #b98a10;
+    --amber-bg: #fdf6e3; --green: #3e8e5a; --green-bg: #ecf5ef; --red: #b0483e;
+    --neutral-bg: #f1f4f7; --code-bg: #eceff3;
+  }
+  @media (prefers-color-scheme: dark) { :root {
+    --paper: #14181d; --ink: #e8edf2; --muted: #93a1b0; --line: #313a44;
+    --card: #1b2129; --gate: #6d9aec; --gate-bg: #1d2a41; --amber: #d9a94a;
+    --amber-bg: #2e2712; --green: #6bb388; --green-bg: #17281d; --red: #d3766c;
+    --neutral-bg: #222932; --code-bg: #232a33;
+  } }
+  :root[data-theme="light"] {
+    --paper: #fafbfc; --ink: #1c2530; --muted: #5b6a7a; --line: #d4dbe3;
+    --card: #ffffff; --gate: #3b6fd4; --gate-bg: #eef3fc; --amber: #b98a10;
+    --amber-bg: #fdf6e3; --green: #3e8e5a; --green-bg: #ecf5ef; --red: #b0483e;
+    --neutral-bg: #f1f4f7; --code-bg: #eceff3;
+  }
+  :root[data-theme="dark"] {
+    --paper: #14181d; --ink: #e8edf2; --muted: #93a1b0; --line: #313a44;
+    --card: #1b2129; --gate: #6d9aec; --gate-bg: #1d2a41; --amber: #d9a94a;
+    --amber-bg: #2e2712; --green: #6bb388; --green-bg: #17281d; --red: #d3766c;
+    --neutral-bg: #222932; --code-bg: #232a33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--paper); color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+    margin: 0; padding: 2.5rem 1.25rem 5rem;
+  }
+  .sheet { max-width: 1020px; margin: 0 auto; }
+  .eyebrow {
+    font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: .5rem 0 .4rem; letter-spacing: -.015em; text-wrap: balance; }
+  .lede { color: var(--muted); max-width: 62ch; margin: 0 0 .4rem; }
+  h2 { font-size: 1.05rem; margin: 0; letter-spacing: -.01em; }
+  .band { margin-top: 2.6rem; }
+  .band-head { display: flex; align-items: baseline; gap: .8rem; border-bottom: 1px solid var(--line); padding-bottom: .55rem; margin-bottom: 1.2rem; }
+  .band-head .tag {
+    font: 600 10.5px/1 ui-monospace, Menlo, monospace; letter-spacing: .1em;
+    padding: .32em .6em; border-radius: 3px; text-transform: uppercase;
+  }
+  .tag.base { background: var(--neutral-bg); color: var(--muted); }
+  .tag.star { background: var(--gate-bg); color: var(--gate); }
+  code, .m {
+    font: 500 .86em ui-monospace, "SF Mono", Menlo, monospace;
+    background: var(--code-bg); padding: .1em .35em; border-radius: 3px; white-space: nowrap;
+  }
+  /* ---------- diagram primitives ---------- */
+  .node {
+    background: var(--card); border: 1.5px solid var(--line); border-radius: 6px;
+    padding: .55rem .85rem; text-align: center; min-width: 8.5rem;
+  }
+  .node b { display: block; font-size: .92rem; }
+  .node small { display: block; color: var(--muted); font-size: .74rem; line-height: 1.35; margin-top: .15rem; }
+  .node.gate { border-color: var(--gate); background: var(--gate-bg); }
+  .node.gate b { color: var(--gate); }
+  .node.rel { border-color: var(--amber); background: var(--amber-bg); }
+  .node.rel b { color: var(--amber); }
+  .node.quarantine { border-style: dashed; border-color: var(--amber); background: var(--amber-bg); }
+  .node.ghost { border-style: dashed; opacity: .75; }
+  .node.state { border-width: 2px; border-color: var(--ink); }
+  .flow { display: flex; flex-direction: column; align-items: center; }
+  .arr { display: flex; flex-direction: column; align-items: center; color: var(--muted); padding: .1rem 0; }
+  .arr .lbl { font: 500 .72rem ui-monospace, Menlo, monospace; padding: .05rem 0 .1rem; }
+  .arr svg { display: block; }
+  .stroke { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+  .fill { fill: var(--muted); }
+  .hrow { display: flex; gap: .9rem; align-items: stretch; justify-content: center; flex-wrap: wrap; }
+  .pain { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: .8rem; margin-top: 1.1rem; }
+  .pain div { background: var(--neutral-bg); border-radius: 6px; padding: .6rem .8rem; font-size: .84rem; color: var(--muted); }
+  .pain b { color: var(--red); font-size: .8rem; letter-spacing: .04em; }
+  .wide { overflow-x: auto; padding-bottom: .5rem; }
+  .legend { display: flex; gap: 1.4rem; flex-wrap: wrap; margin-top: 1.1rem; font-size: .8rem; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: .45rem; }
+  .sw { width: 13px; height: 13px; border-radius: 3px; display: inline-block; border: 1.5px solid var(--line); background: var(--card); }
+  .sw.g { border-color: var(--gate); background: var(--gate-bg); }
+  .sw.a { border-color: var(--amber); background: var(--amber-bg); }
+  .sw.q { border-color: var(--amber); background: var(--amber-bg); border-style: dashed; }
+  .sw.t { border-color: var(--green); background: var(--green-bg); }
+  /* training band */
+  .train {
+    margin-top: 1.4rem; border: 1.5px solid var(--green); background: var(--green-bg);
+    border-radius: 8px; padding: .9rem 1.1rem;
+  }
+  .train b.title { color: var(--green); font-size: .8rem; letter-spacing: .09em; text-transform: uppercase; }
+  .train p { margin: .45rem 0 0; font-size: .88rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .87rem; }
+  th, td { text-align: left; padding: .55rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  td:first-child, th:first-child { padding-left: 0; }
+  .foot { margin-top: 2.2rem; color: var(--muted); font-size: .82rem; max-width: 70ch; }
+</style>
+
+<div class="sheet">
+  <div class="eyebrow">Design note · agentic-evidential-rl · builds on the CompactionRL replication</div>
+  <h1>EDL-Gated Belief-State Updates in the Agent RL Loop</h1>
+  <p class="lede">Replace indiscriminate context appends and emergency free-form summaries with an evidential
+  controller (EDL_A / EDL_M / EDL_R) that decides <em>what</em> enters the agent's belief state and
+  <em>how it is structured</em> — trained end-to-end with the CompactionRL machinery we just replicated.</p>
+
+  <!-- ================= BASELINE ================= -->
+  <div class="band">
+    <div class="band-head"><span class="tag base">A · Current</span><h2>Replicated CompactionRL loop — ungated state update</h2></div>
+    <div class="wide">
+      <div class="hrow" style="align-items:center; min-width:840px;">
+        <div class="node state"><b>Policy <span class="m">&pi;&theta;</span></b><small>act / summarize</small></div>
+        <div class="arr"><span class="lbl">action</span><svg width="52" height="10"><line x1="0" y1="5" x2="44" y2="5" class="stroke"/><path d="M44 1 L52 5 L44 9 Z" class="fill"/></svg></div>
+        <div class="node"><b>Environment</b><small>search tool / task</small></div>
+        <div class="arr"><span class="lbl">obs <span class="m">o&#8348;</span></span><svg width="52" height="10"><line x1="0" y1="5" x2="44" y2="5" class="stroke"/><path d="M44 1 L52 5 L44 9 Z" class="fill"/></svg></div>
+        <div class="node ghost"><b>Append verbatim</b><small>every token enters window <span class="m">h&#8348;</span></small></div>
+        <div class="arr"><span class="lbl">C&minus;|h&#8348;|&lt;T</span><svg width="52" height="10"><line x1="0" y1="5" x2="44" y2="5" class="stroke"/><path d="M44 1 L52 5 L44 9 Z" class="fill"/></svg></div>
+        <div class="node ghost"><b>Free-form summary <span class="m">S&#8348;</span></b><small>one shot, at budget boundary</small></div>
+      </div>
+    </div>
+    <div class="pain">
+      <div><b>1 · No admission control</b><br>distractor documents and noise contaminate state as readily as gold evidence.</div>
+      <div><b>2 · Episodic, lossy compression</b><br>state is only reorganized under budget pressure; one bad summary destroys the trajectory (observed: dropped-entity failures).</div>
+      <div><b>3 · Unstructured memory</b><br>contradictions, duplicates and unsupported claims coexist with no evidence bookkeeping.</div>
+    </div>
+  </div>
+
+  <!-- ================= EDL VERSION ================= -->
+  <div class="band">
+    <div class="band-head"><span class="tag star">B · Proposed</span><h2>Evidential update controller gating the belief graph</h2></div>
+    <div class="wide"><div style="min-width:860px;">
+
+      <!-- row: policy env obs -->
+      <div class="hrow" style="align-items:center;">
+        <div class="node state"><b>Policy <span class="m">&pi;&theta;</span></b><small>conditions on serialized <span class="m">G&#8348;</span> + last-k raw turns</small></div>
+        <div class="arr"><span class="lbl">action</span><svg width="52" height="10"><line x1="0" y1="5" x2="44" y2="5" class="stroke"/><path d="M44 1 L52 5 L44 9 Z" class="fill"/></svg></div>
+        <div class="node"><b>Environment</b><small>search tool / task</small></div>
+        <div class="arr"><span class="lbl">obs <span class="m">o&#8348;</span></span><svg width="52" height="10"><line x1="0" y1="5" x2="44" y2="5" class="stroke"/><path d="M44 1 L52 5 L44 9 Z" class="fill"/></svg></div>
+        <div class="flow">
+          <div class="node gate"><b>EDL_A · Admission</b><small>Dirichlet <span class="m">&alpha;</span> over {admit, ignore} + uncertainty <span class="m">u</span></small></div>
+        </div>
+      </div>
+
+      <!-- admission fork -->
+      <div class="hrow" style="margin-top:.2rem; justify-content:flex-end; gap:3.2rem; padding-right:1rem;">
+        <div class="flow">
+          <div class="arr"><svg width="10" height="26"><line x1="5" y1="0" x2="5" y2="18" class="stroke"/><path d="M1 18 L5 26 L9 18 Z" class="fill"/></svg><span class="lbl">admit</span></div>
+          <div class="node"><b>Atomizer + Proposer</b><small>split into atomic claims <span class="m">c&#8321;..c&#8344;</span>, propose edits</small></div>
+          <div class="arr"><svg width="10" height="22"><line x1="5" y1="0" x2="5" y2="14" class="stroke"/><path d="M1 14 L5 22 L9 14 Z" class="fill"/></svg></div>
+          <div class="node gate"><b>EDL_M · Merge or Append</b><small>per claim, against nearest node in <span class="m">G&#8348;</span></small></div>
+        </div>
+        <div class="flow">
+          <div class="arr"><svg width="10" height="26"><line x1="5" y1="0" x2="5" y2="18" class="stroke" stroke-dasharray="3 3"/><path d="M1 18 L5 26 L9 18 Z" class="fill"/></svg><span class="lbl">ignore</span></div>
+          <div class="node ghost"><b>Dropped</b><small>logged, never enters state</small></div>
+        </div>
+      </div>
+
+      <!-- merge/append fork -->
+      <div class="hrow" style="margin-top:.9rem; gap:3rem;">
+        <div class="flow">
+          <div class="arr"><svg width="10" height="24"><line x1="5" y1="0" x2="5" y2="16" class="stroke"/><path d="M1 16 L5 24 L9 16 Z" class="fill"/></svg><span class="lbl">merge</span></div>
+          <div class="node"><b>Update node</b><small>evidence mass <span class="m">e&#43;&#43;</span>, dedupe</small></div>
+        </div>
+        <div class="flow">
+          <div class="arr"><svg width="10" height="24"><line x1="5" y1="0" x2="5" y2="16" class="stroke"/><path d="M1 16 L5 24 L9 16 Z" class="fill"/></svg><span class="lbl">append</span></div>
+          <div class="node rel"><b>EDL_R · Relationship</b><small>new claim vs. existing graph</small></div>
+          <div class="hrow" style="margin-top:.7rem; gap:1.1rem;">
+            <div class="flow"><div class="arr"><svg width="10" height="18"><line x1="5" y1="0" x2="5" y2="10" class="stroke"/><path d="M1 10 L5 18 L9 10 Z" class="fill"/></svg></div>
+              <div class="node" style="border-color:var(--green); background:var(--green-bg);"><b style="color:var(--green)">Supports</b><small>typed edge, mass up</small></div></div>
+            <div class="flow"><div class="arr"><svg width="10" height="18"><line x1="5" y1="0" x2="5" y2="10" class="stroke"/><path d="M1 10 L5 18 L9 10 Z" class="fill"/></svg></div>
+              <div class="node" style="border-color:var(--red);"><b style="color:var(--red)">Contradicts</b><small>conflict edge kept explicit; triggers re-verify</small></div></div>
+            <div class="flow"><div class="arr"><svg width="10" height="18"><line x1="5" y1="0" x2="5" y2="10" class="stroke" stroke-dasharray="3 3"/><path d="M1 10 L5 18 L9 10 Z" class="fill"/></svg></div>
+              <div class="node quarantine"><b>None &rarr; Quarantine</b><small>low-evidence buffer, outside active context; promoted on corroboration, expired on TTL</small></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- belief graph + loop back -->
+      <div class="hrow" style="margin-top:1.1rem; align-items:center;">
+        <div class="node state" style="min-width:15rem;"><b>Belief graph <span class="m">G&#8348;</span></b><small>nodes = claims with evidential mass · edges = supports / contradicts · replaces raw history</small></div>
+        <div class="arr"><span class="lbl">serialize, always &le; C</span><svg width="70" height="10"><line x1="0" y1="5" x2="62" y2="5" class="stroke"/><path d="M62 1 L70 5 L62 9 Z" class="fill"/></svg></div>
+        <div class="node"><b>Working context</b><small><span class="m">(s) &oplus; ser(G&#8348;) &oplus; last-k turns</span> — no emergency compaction; consolidation is continuous</small></div>
+        <div class="arr"><span class="lbl">back to &pi;&theta;</span><svg width="52" height="10"><line x1="0" y1="5" x2="44" y2="5" class="stroke"/><path d="M44 1 L52 5 L44 9 Z" class="fill"/></svg></div>
+        <div class="node state"><b>Policy <span class="m">&pi;&theta;</span></b><small>next action</small></div>
+      </div>
+
+    </div></div>
+
+    <div class="legend">
+      <span><span class="sw g"></span> EDL gate (trainable, uncertainty-aware)</span>
+      <span><span class="sw a"></span> relationship typing</span>
+      <span><span class="sw q"></span> quarantine (held out of context)</span>
+      <span><span class="sw"></span> existing machinery</span>
+      <span><span class="sw t"></span> reward / training flow</span>
+    </div>
+
+    <div class="train">
+      <b class="title">Training — the CompactionRL trainer transfers directly</b>
+      <p>Gate decisions (<span class="m">EDL_A/M/R</span>) are emitted as tokens by the same policy, so a rollout partitions into
+      <em>execution segments + belief-edit segments</em> — the exact variable-segment structure CompactionRL was built for.
+      All segments share the terminal task reward <span class="m">R(&tau;)</span>; <b>token-level loss normalization</b> absorbs the
+      variable number of gate decisions per rollout, and <b>cross-trajectory GAE</b> <span class="m">(&gamma;&lambda;)^{N&gt;s}</span> assigns credit
+      across belief-edit boundaries. One addition: the evidential regularizer
+      <span class="m">L = L_PPO + &beta;&middot;KL(Dir(&alpha;) &Vert; Dir(1))</span> on incorrect or unresolved decisions, so gates report calibrated
+      uncertainty instead of overcommitting — the property that justifies quarantine.</p>
+    </div>
+  </div>
+
+  <!-- ================= MAPPING ================= -->
+  <div class="band">
+    <div class="band-head"><span class="tag base">C · Mapping</span><h2>What carries over from the replication</h2></div>
+    <table>
+      <tr><th>CompactionRL (replicated)</th><th>EDL-gated version</th><th>Why it transfers</th></tr>
+      <tr><td>Variable summary segments per rollout</td><td>Variable gate/edit segments per rollout</td><td>Token-level normalization already corrects segment-count bias (paper Eq. 12; ablation confirmed direction)</td></tr>
+      <tr><td>Credit across compaction boundary</td><td>Credit across belief-graph edits</td><td>Cross-trajectory GAE correction is boundary-agnostic (Eqs. 13–15)</td></tr>
+      <tr><td>Summary trained only by task reward</td><td>Gates trained by task reward + evidential regularizer</td><td>Same shared-terminal-reward principle; regularizer adds calibrated uncertainty</td></tr>
+      <tr><td>Episodic compaction when <span class="m">C&minus;|h|&lt;T</span></td><td>Continuous consolidation; context always &le; C</td><td>Removes the single-point-of-failure summary our failure traces exhibit</td></tr>
+      <tr><td>Eval: Single &times;1 vs Compacted &times;4</td><td>Eval: ungated vs EDL-gated state, same budgets</td><td>Same protocol isolates the state-update policy as the treatment</td></tr>
+    </table>
+  </div>
+
+  <p class="foot">Hypothesis for the first experiment: on the v7 environment (closed-book-hard HotpotQA, C=768,
+  bulky observations), EDL-gating beats free-form compaction summaries because admission control keeps distractor
+  paragraphs out of state and quarantine prevents low-evidence claims (the wrong-guess answers we observed) from
+  driving actions. The v7 arms become the baselines; the EDL controller replaces the summary step only, leaving
+  reward, data, and budgets identical.</p>
+</div>
