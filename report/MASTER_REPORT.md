@@ -287,7 +287,72 @@ risks the modular-gate framing. Lowest priority.*
 
 ---
 
-## 7. One-paragraph conclusion
+## 7. Proposed direction: soft EDL-*in*-RL (decouple the uncertainty signal from hard gating)
+
+**Synthesis of the whole study.** We bundled two separable things into one architecture:
+- **(a) a hard, discrete, structured state** (the bounded atomic-claim belief list, admit/reject) — this
+  is what **caps clean accuracy** (the synthesis deficit, §3.7), and
+- **(b) the EDL uncertainty signal** — this is what **buys poison robustness** (§3.4).
+
+The evidence says (a) is the liability and (b) is the asset — and they are independent. M2 already
+showed *soft* uncertainty-as-salience beats a *hard* uncertainty write-gate; the synthesis deficit is
+specific to the discrete representation, not to the EDL signal. **The proposed direction is therefore:
+drop the hard gate, keep the EDL signal, and wire it *softly into free-form RL* — so the model keeps
+the summary's synthesis strength (clean accuracy) while gaining the gate's robustness.**
+
+### Hypotheses
+
+- **H1.** A free-form (CompactionRL) summary agent that can *see* per-claim EDL confidence will learn to
+  discount low-evidence claims, retaining clean-accuracy (cond-F1 ≈ 35) **and** dropping poison-adoption
+  below the summary baseline's 19% — i.e., synthesis-strength accuracy *and* robustness from one model.
+- **H2.** The confidence signal is only learnable if training includes adversarial examples: on
+  all-clean data the tags are uninformative, so the policy ignores them. Poison/noise-augmented training
+  is necessary for H1 to materialize.
+- **H3 (soft ≻ hard).** Confidence-weighted (soft) influence on the state beats binary admit/reject at
+  matched robustness, because it never discards information that synthesis needs.
+
+### Three integration channels (complementary, not alternatives)
+
+1. **EDL in the policy (input) — the core.** Annotate each retrieved claim in a *free-form* acting
+   window with its EDL confidence, e.g. `[conf 0.31] "…"`. The policy stays free-form (synthesizes),
+   but can now distrust shaky evidence. Soft — no hard discard, no synthesis loss.
+2. **EDL in the reward — poison-augmented *terminal* reward only.** Train on a mix (~30–50%) of
+   poisoned/noisy sessions so trusting a flagged claim → wrong answer → low reward (makes the tag
+   learnable, per H2). **Avoid dense EDL shaping** — §3.1 showed dense/step rewards reward-hack.
+3. **EDL in the state-update — soft, not hard.** If any structured memory is kept, make a claim's
+   influence ∝ (1−U) rather than binary in/out (generalizes the M2 result).
+
+### Concrete first experiment — "EDL-tagged compaction with poison-augmented RL"
+
+- Backbone: free-form CompactionRL summary (synthesis intact).
+- Channel 1: EDL confidence tags injected into the acting window.
+- Channel 2: `--poison_frac ≈ 0.3–0.5` of training sessions poisoned/noisy; terminal reward only.
+- Eval (existing harnesses): clean cond-F1 (target: retain ~35) **and** poison-adoption (target: below
+  the 19% summary baseline). Success = the result hard gating could not give — accuracy *and* robustness
+  in one RL-trained model.
+- Buildable on what exists: EDL heads already emit the tags; the CompactionRL engine exists;
+  `make_poison.py` / `make_noise.py` already generate the augmented training data.
+
+### Is EDL jointly trained during RL? — frozen first, joint only if warranted
+
+- **Default: EDL frozen** (a fixed confidence feature). Note a hard constraint: if the tag is injected
+  as **text**, it is a non-differentiable discretization — RL gradients *cannot* reach the EDL heads, so
+  EDL is necessarily frozen in the text-tag design. Frozen also isolates the question "can the policy
+  *use* the signal?" and reuses the fact that frozen EDL already delivered the §3.4 poison win.
+- **Joint training is a distinct, higher-risk variant** (this report's P5). It requires a
+  **differentiable** EDL→policy connection (inject EDL logits as a continuous feature / gating scalar,
+  not text). *Gain:* task-adapts the general gate into a sharper corpus-specific poison detector.
+  *Risks:* (i) destroys the pretrained heads' general calibration; (ii) weak credit assignment — the
+  small heads sit at the end of a long, noisy RL chain; (iii) RL instability / degenerate
+  policy-ignores-tag equilibria (seen twice already).
+- **Decision rule:** run the frozen version first. Move to joint training only if the frozen signal
+  proves *under-calibrated for this corpus's poison* (i.e., the policy would benefit from a sharper
+  detector than the pretrained heads provide). Structure the injection point so it can later be swapped
+  from text-tag (frozen) to continuous-feature (co-trainable) without reworking the engine.
+
+---
+
+## 8. One-paragraph conclusion
 
 The EDL-gated belief-state agent **matches** a fairly-configured CompactionRL on clean multi-hop QA
 accuracy (23.9 vs 23.4 F1, n.s., robust across EM/lenient/judge) while using **bounded, ~12%-lower
